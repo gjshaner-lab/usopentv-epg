@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1147 channels currently shown in the app
-(excluded: 61 non-English, 74 manually, 232 not responding)
+1137 channels currently shown in the app
+(excluded: 61 non-English, 74 manually, 242 not responding)
 ============================================================
 
 00s Replay
@@ -93,11 +93,7 @@ AKC TV Puppies (1080p)
 Al-Fady TV (1080p) [Not 24/7]
 Al-Mahdi TV (1080p)
 Aliento Vision (720p) [Not 24/7]
-Alkarma TV Family (1080p) [Not 24/7]
-Alkarma TV Middle East (1080p) [Not 24/7]
 Alkarma TV North America & Canada (1080p) [Not 24/7]
-Alkarma TV Praise (720p) [Not 24/7]
-Alkarma TV Talmaza Discipleship (1080p) [Not 24/7]
 Alkarma TV Youth & English (1080p) [Not 24/7]
 All Reality by WE tv (1080p)
 All Weddings WE tv (1080p)
@@ -112,6 +108,7 @@ America's Test Kitchen (720p)
 America's Voice (720p)
 America's Voice News (720p)
 American Heroes Channel (720p)
+American Horrors (480p)
 Ameritrade (1080p) [Not 24/7]
 AMGA TV (720p) [Not 24/7]
 AMP 1 (720p)
@@ -391,7 +388,6 @@ Fashion Finds (720p)
 Fast TV (720p)
 Fear Factor (1080p)
 Feel Good Drama
-Fernandina Beach Channel (720p) [Not 24/7]
 FGTV (United States)
 Fierro a Fondo TV (1080p)
 FilmRise Forensic Files (720p) [Geo-blocked]
@@ -441,7 +437,6 @@ Fox Weather KTVU (1080p)
 Fox Weather WFLD (1080p) [Geo-blocked]
 Fox Weather WOFL (1080p)
 Free Speech TV (720p)
-Freeform (720p)
 FrightFlix (720p)
 FTF Sports (720p)
 Fubo Sports Network (1080p)
@@ -481,7 +476,6 @@ Hallmark Mystery (720p) [Geo-blocked]
 Happy Days
 HappyKids (1080p)
 Harmony Gospel Music TV (1080p)
-Harvest USA (576p)
 Hasbro Legends (1080p) [Geo-blocked]
 HauntTV (1080p)
 HBCU-GO Sports (720p)
@@ -553,6 +547,7 @@ Kern County TV (720p)
 Kids Movie Club
 KidsFlix (1080p) [Not 24/7]
 KIIO-LD 10.1
+KIIO-LD 10.4 (480p)
 KMCT-TV 39.1
 KNOV-CD 41.1 (720p)
 KNXV-TV 61.1 (1080p)
@@ -690,11 +685,6 @@ NCTV79 (1080p)
 NEW K-POP (1080p)
 NEW K.MOVIES (1080p)
 News of the World USA (1080p)
-News12 Bronx (1080p) [Geo-blocked]
-News12 Brooklyn (720p) [Geo-blocked]
-News12 Conneticut (1080p) [Geo-blocked]
-News12 Long Island (1080p) [Geo-blocked]
-News12+ Long Island (1080p) [Geo-blocked]
 News12+ New York (1080p) [Geo-blocked]
 Newsmax 2 (1080p)
 Newsmax 2 KPVM-LD (484p)
