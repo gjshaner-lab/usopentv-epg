@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1148 channels currently shown in the app
-(excluded: 61 non-English, 74 manually, 234 not responding)
+1140 channels currently shown in the app
+(excluded: 61 non-English, 74 manually, 242 not responding)
 ============================================================
 
 00s Replay
@@ -94,11 +94,7 @@ AKC TV Puppies (1080p)
 Al-Fady TV (1080p) [Not 24/7]
 Al-Mahdi TV (1080p)
 Aliento Vision (720p) [Not 24/7]
-Alkarma TV Family (1080p) [Not 24/7]
-Alkarma TV Middle East (1080p) [Not 24/7]
 Alkarma TV North America & Canada (1080p) [Not 24/7]
-Alkarma TV Praise (720p) [Not 24/7]
-Alkarma TV Talmaza Discipleship (1080p) [Not 24/7]
 Alkarma TV Youth & English (1080p) [Not 24/7]
 All Reality by WE tv (1080p)
 All Weddings WE tv (1080p)
@@ -107,13 +103,11 @@ Almagd TV Middle East (1080p) [Not 24/7]
 Always Funny Videos (720p)
 Amazing Facts TV (1080p)
 AMC Thrillers (1080p)
-America TeVe (1080p)
 America's Next Top Model
 America's Test Kitchen (720p)
 America's Voice (720p)
 America's Voice News (720p)
 American Heroes Channel (720p)
-American Horrors (480p)
 Ameritrade (1080p) [Not 24/7]
 AMGA TV (720p) [Not 24/7]
 AMP 1 (720p)
@@ -143,7 +137,6 @@ AWE International (720p)
 AWE Plus (720p)
 AWE Plus KPVM-LD (484p)
 Baby Shark TV (1080p)
-BabyFirst (720p)
 Backstage (1080p)
 Bar Rescue
 Bark TV (1080p)
@@ -693,8 +686,8 @@ NCTV79 (1080p)
 NEW K-POP (1080p)
 NEW K.MOVIES (1080p)
 News of the World USA (1080p)
-News12 Bronx (1080p) [Geo-blocked]
 News12 Long Island (1080p) [Geo-blocked]
+News12+ Connecticut (1080p) [Geo-blocked]
 News12+ Long Island (1080p) [Geo-blocked]
 News12+ New York (1080p) [Geo-blocked]
 Newsmax 2 (1080p)
@@ -871,7 +864,6 @@ Ridiculousness
 RiffTrax (720p)
 Right Now TV (720p)
 Roar (1080p)
-Roar KCWX (720p) [Not 24/7]
 Roar KOKI-TV (1080p)
 Roar WTVF (1080p)
 RTH-TV1 (1080p)
