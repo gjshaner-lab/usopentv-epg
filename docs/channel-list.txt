@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1140 channels currently shown in the app
-(excluded: 61 non-English, 74 manually, 242 not responding)
+1145 channels currently shown in the app
+(excluded: 61 non-English, 74 manually, 237 not responding)
 ============================================================
 
 00s Replay
@@ -108,6 +108,7 @@ America's Test Kitchen (720p)
 America's Voice (720p)
 America's Voice News (720p)
 American Heroes Channel (720p)
+American Horrors (480p)
 Ameritrade (1080p) [Not 24/7]
 AMGA TV (720p) [Not 24/7]
 AMP 1 (720p)
@@ -123,6 +124,7 @@ Antiques Roadshow UK (1080p)
 Are We There Yet? (1080p)
 Armenia 1 America (1080p)
 ARTFLIX Movie Classics (720p)
+ARTN TV (1080p) [Not 24/7]
 Aspire TV Life (1080p)
 At Home with Family Handyman (720p)
 ATL 26
@@ -136,7 +138,9 @@ AWE (720p)
 AWE International (720p)
 AWE Plus (720p)
 AWE Plus KPVM-LD (484p)
+AXS TV (576p)
 Baby Shark TV (1080p)
+BabyFirst (720p)
 Backstage (1080p)
 Bar Rescue
 Bark TV (1080p)
@@ -152,6 +156,7 @@ Beach TV Florida & Alabama (720p)
 Beach TV Key West & Florida Keys (720p)
 Beach TV Myrtle Beach & The Grand Strand (720p)
 Beach TV Panama City (720p)
+beIN Sports USA (576p)
 beIN SPORTS XTRA (1080p)
 BEK News (720p)
 BEK Sports West (720p)
@@ -209,7 +214,6 @@ Canela TV (1080p)
 Car Chase (720p)
 Cars.TV (720p)
 Cartoon Network (United States) [Not 24/7;Geo-blocked]
-Cartoon Network (United States) West (1080p) [Geo-blocked]
 Catholic Faith Network (720p)
 Catholic TV (1080p)
 CBN Family (1080p)
@@ -298,7 +302,6 @@ CMT (720p)
 CMT Equal Play (720p)
 CMTV (720p)
 CNN (720p)
-CNN HD (720p) [Geo-blocked]
 CNN Headlines (1080p) [Geo-blocked]
 CNN Originals (1080p)
 Cold Case Files (1080p)
@@ -348,7 +351,6 @@ DerryTV 17 (720p)
 DerryTV 23 (720p)
 Designated Survivor (1080p) [Geo-blocked]
 Destination America (720p)
-Discovery Channel (United States) (1080p) [Geo-blocked]
 Discovery Turbo (United States) (720p)
 Disney Channel (United States) (720p)
 Disney XD (United States) (720p)
@@ -392,6 +394,7 @@ FGTV (United States)
 Fierro a Fondo TV (1080p)
 FilmRise Forensic Files (720p) [Geo-blocked]
 FINTECH.TV (1080p)
+FITE 24/7 (1080p)
 Flicks of Fury
 Flowers TV USA (396p)
 FMH Kids (720p)
@@ -429,6 +432,8 @@ Fox (United States) WVUE-DT (1080p) [Geo-blocked]
 Fox (United States) WXIX-TV (1080p) [Geo-blocked]
 Fox (United States) WXMI (1080p)
 Fox (United States) WXXV-TV (720p)
+Fox Business Network (576p)
+Fox News Channel (1080p)
 Fox News Radio (720p)
 Fox Soul (1080p)
 Fox Sports 1 (720p)
@@ -452,6 +457,7 @@ GCN America (720p)
 GEB Network KBPX-LD (1080p)
 Gem Shopping Network (720p)
 Genesis Science Network (720p)
+Giggle Mug (576p)
 Gillette Public Access Television Channel 189
 Gillette Public Access Television Channel 190
 Gillette Public Access Television Channel 192
@@ -459,6 +465,7 @@ Girlfriends Films
 Glendale 11 AZ (360p)
 Global Fashion Channel (1080p)
 God's Learning Channel KPCB-DT (480p)
+Golf Channel (United States) (576p)
 GoodLife 45 (720p) [Not 24/7]
 Gordon Ramsay's Hell's Kitchen
 Gospel Truth TV (1080p)
@@ -486,7 +493,6 @@ Hi-YAH! (1080p)
 High Vision TV (1080p) [Not 24/7]
 Hillsborough TV (360p)
 His Glory TV (1080p)
-History (United States) (720p)
 History Hit (1080p)
 HLN (720p)
 HMI PROMZ NEWS (720p)
@@ -518,7 +524,6 @@ INSP (720p)
 Instant Saga
 InTouch+ (1080p) [Geo-blocked]
 Investiga US
-Investigation Discovery (United States) (1080p) [Geo-blocked]
 INWILD (1080p)
 ION Plus (1080p)
 ION TV (1080p)
@@ -642,6 +647,7 @@ MovieSphere Gold WFXT (1080p)
 Mr Bean Animated (1080p)
 MRVTV Channel 44 (720p)
 MRVTV Channel 45 (720p)
+MS NOW (432p)
 MST3K (1080p)
 MTC
 MTV (United States) (1080p)
@@ -660,7 +666,6 @@ NAT TV (1080p)
 Natick Education Channel (720p)
 Natick Government Channel (720p)
 Natick Public Access Channel (720p)
-National Geographic (United States) (720p)
 NBA TV (720p)
 NBC Comedy Vault (1080p)
 NBC KJRH-TV (1080p)
@@ -686,18 +691,19 @@ NCTV79 (1080p)
 NEW K-POP (1080p)
 NEW K.MOVIES (1080p)
 News of the World USA (1080p)
+News12 Conneticut (1080p) [Geo-blocked]
 News12 Long Island (1080p) [Geo-blocked]
-News12+ Connecticut (1080p) [Geo-blocked]
+News12 New Jersey (1080p) [Geo-blocked]
 News12+ Long Island (1080p) [Geo-blocked]
-News12+ New York (1080p) [Geo-blocked]
+News12+ New Jersey (1080p) [Geo-blocked]
 Newsmax 2 (1080p)
 Newsmax 2 KPVM-LD (484p)
 Newsmax TV (720p)
 Newsy (1080p)
 NFL Channel (720p)
+NFL Network (576p)
 NHL Network (1080p)
 NHRA TV (1080p)
-Nick Jr. (United States) (720p)
 Nick Jr. Pluto TV (720p)
 Nickelodeon Pluto TV (720p)
 Nicktoons (United States) (720p)
@@ -864,6 +870,7 @@ Ridiculousness
 RiffTrax (720p)
 Right Now TV (720p)
 Roar (1080p)
+Roar KCWX (720p) [Not 24/7]
 Roar KOKI-TV (1080p)
 Roar WTVF (1080p)
 RTH-TV1 (1080p)
@@ -1008,7 +1015,6 @@ Timeless TV
 Tin TV (720p)
 TLN KQSL (720p)
 TMZ (1080p) [Geo-blocked]
-TNT (United States) (720p) [Geo-blocked]
 TNT (United States) West (720p) [Geo-blocked]
 TNT Sports 4
 TODAY All Day (1080p)
@@ -1123,7 +1129,6 @@ Women's Sports Network (1080p)
 World Channel (1080p)
 World Channel WGTV (1080p)
 World Harvest TV (360p)
-WOX TV (1080p)
 WPLG 10.1 (720p)
 WPS-TV (360p)
 WSOC Now (1080p) [Geo-blocked]
