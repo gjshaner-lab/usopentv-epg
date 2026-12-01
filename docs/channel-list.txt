@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1148 channels currently shown in the app
-(excluded: 61 non-English, 74 manually, 234 not responding)
+1152 channels currently shown in the app
+(excluded: 61 non-English, 74 manually, 232 not responding)
 ============================================================
 
 00s Replay
@@ -46,9 +46,9 @@ ABC KXXV (1080p)
 ABC News Live 1 (1080p)
 ABC News Live 10 (1080p)
 ABC News Live 2 (720p)
-ABC News Live 3 (720p)
-ABC News Live 4 (720p)
-ABC News Live 5 (720p)
+ABC News Live 3 (1080p)
+ABC News Live 4 (1080p)
+ABC News Live 5 (1080p)
 ABC News Live 6 (1080p)
 ABC News Live 7 (1080p)
 ABC News Live 8 (1080p)
@@ -83,6 +83,7 @@ ACL Cornhole TV (1080p)
 ACTV (United States) (720p)
 Adrenalina Pura TV (720p)
 Adult Swim West [Not 24/7;Geo-blocked]
+AFTV (1080p)
 AFV (1080p)
 Akaku 53 (1080p)
 Akaku 54 (1080p)
@@ -112,8 +113,8 @@ America's Test Kitchen (720p)
 America's Voice (720p)
 America's Voice News (720p)
 American Heroes Channel (720p)
+American Horrors (480p)
 Ameritrade (1080p) [Not 24/7]
-AMGA TV (720p) [Not 24/7]
 AMP 1 (720p)
 AMP 2 (720p)
 Amu TV
@@ -191,6 +192,7 @@ BMC-HD TV (720p)
 bon appetit (1080p)
 Bonanza
 Boomerang (United States) (720p)
+Botflix Radioo (1080p)
 Botflix TV (1080p)
 Bounce (720p)
 Bounce XL (1080p)
@@ -319,7 +321,7 @@ Cornerstone TV (720p)
 Court TV (1080p)
 Create (1080p)
 Create WMPT (720p)
-Crime + Investigation (720p)
+Crime + Investigation (United States) (720p)
 Crimenes Imperfectos
 Crunchyroll (720p)
 Cruz TV (1080p)
@@ -343,7 +345,6 @@ Dare To Dream Network (720p)
 Dark Matter TV (1080p)
 Dating Disasters
 Daystar TV (1080p)
-Daystar TV Espanol (1080p)
 Daystar TV WSLF-LD (720p)
 DC Council Hearing Room 120 (1080p)
 DCC (1080p)
@@ -452,7 +453,6 @@ Fubo Sports Network HD (1080p)
 Fun Roads (720p)
 Funny AF
 Fuse (1080p)
-Gagsnetwork (576p)
 Galxy TV (720p)
 Game Show Network (720p) [Not 24/7]
 Garfield and Friends
@@ -485,7 +485,6 @@ Hallmark Mystery (720p) [Geo-blocked]
 Happy Days
 HappyKids (1080p)
 Harmony Gospel Music TV (1080p)
-Harvest USA (576p)
 Hasbro Legends (1080p) [Geo-blocked]
 HauntTV (1080p)
 HBCU-GO Sports (720p)
@@ -597,6 +596,7 @@ Logos TV (United States) (1080p) [Not 24/7]
 Logos TV English (1080p) [Not 24/7]
 Logos TV Kids (720p) [Not 24/7]
 Lone Star (1080p)
+Lost Cartoon Treasures (480p)
 Love & Hip Hop
 Love Pets (1080p)
 Love The Planet (1080p)
@@ -636,6 +636,7 @@ MeTV Toons
 Midnight Pulp (1080p)
 Midsomer Murders (1080p)
 Mission Impossible
+Mission TV (1080p) [Not 24/7]
 MLB (720p)
 MNT KCTV (1080p) [Geo-blocked]
 MNT KPTV (1080p) [Geo-blocked]
@@ -697,6 +698,9 @@ NCTV79 (1080p)
 NEW K-POP (1080p)
 NEW K.MOVIES (1080p)
 News of the World USA (1080p)
+News12 New Jersey (1080p) [Geo-blocked]
+News12+ New Jersey (1080p) [Geo-blocked]
+News12+ New York (1080p) [Geo-blocked]
 Newsmax 2 (1080p)
 Newsmax 2 KPVM-LD (484p)
 Newsmax TV (720p)
@@ -739,7 +743,6 @@ Outside TV (1080p)
 Overtime (1080p)
 OWN (720p)
 Pac-12 Insider (1080p)
-Pacific Island Network (1080p)
 Palm Beaches TV (720p)
 Paramount Movie Channel
 Paramount Network (United States) (1080p)
@@ -1020,7 +1023,9 @@ TMZ (1080p) [Geo-blocked]
 TNT (United States) (720p) [Geo-blocked]
 TNT (United States) West (720p) [Geo-blocked]
 TNT Sports 4
+TODAY All Day (1080p)
 Tom And Jerry (720p) [Not 24/7]
+Toon Time (576p)
 Toonami Aftermath (480p)
 Toonami Aftermath West (480p)
 ToonGoggles (720p)
@@ -1126,7 +1131,6 @@ Wine Watches & Whiskey (1080p)
 Wipeout Xtra (1080p)
 Wired2FishTV (720p) [Geo-blocked]
 WLMB (1080p)
-WLNG Radio (410p) [Not 24/7]
 Women's Sports Network (1080p)
 World Channel (1080p)
 World Channel WGTV (1080p)
