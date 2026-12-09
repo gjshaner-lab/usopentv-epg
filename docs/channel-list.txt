@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1163 channels currently shown in the app
-(excluded: 61 non-English, 74 manually, 234 not responding)
+1162 channels currently shown in the app
+(excluded: 61 non-English, 74 manually, 236 not responding)
 ============================================================
 
 00s Replay
@@ -110,11 +110,7 @@ AKC TV Puppies (1080p)
 Al-Fady TV (1080p) [Not 24/7]
 Al-Mahdi TV (1080p)
 Aliento Vision (720p) [Not 24/7]
-Alkarma TV Family (1080p) [Not 24/7]
-Alkarma TV Middle East (1080p) [Not 24/7]
 Alkarma TV North America & Canada (1080p) [Not 24/7]
-Alkarma TV Praise (720p) [Not 24/7]
-Alkarma TV Talmaza Discipleship (1080p) [Not 24/7]
 Alkarma TV Youth & English (1080p) [Not 24/7]
 All Reality by WE tv (1080p)
 All Weddings WE tv (1080p)
@@ -253,15 +249,12 @@ CBS News 24/7 (720p)
 CBS News Baltimore (720p)
 CBS News Bay Area (720p)
 CBS News Boston (720p)
-CBS News Chicago (720p)
 CBS News Colorado (720p)
 CBS News Detroit (720p)
 CBS News Los Angeles (720p)
 CBS News Miami (720p)
 CBS News Minnesota (720p)
 CBS News New York (720p)
-CBS News Philly (720p)
-CBS News Pittsburgh (720p)
 CBS News Sacramento (720p)
 CBS Sports Golazo Network (720p)
 CBS Sports HQ (720p)
@@ -298,8 +291,10 @@ Cinevault 80s (540p) [Geo-blocked]
 Cinevault Westerns (540p) [Geo-blocked]
 Circle (1080p)
 City of Fort Pierce (720p)
+City of Pompano Beach (720p)
 City TV Carlsbad (720p)
 City TV Channel 3/41 (360p)
+CityTV 20 Santa Monica (360p) [Not 24/7]
 CityTV Lakewood (720p)
 CityTV San Diego (360p)
 Clarity 4K (2160p) [Geo-blocked]
@@ -366,6 +361,7 @@ DCC (1080p)
 DCC: Making the Team
 Deal or No Deal (1080p)
 Degrassi
+Denver 8 TV (720p)
 DerryTV 17 (720p)
 DerryTV 23 (720p)
 Designated Survivor (1080p) [Geo-blocked]
@@ -580,7 +576,7 @@ KVTN-DT 25.1 (720p)
 La Voz de Jesus HD (720p) [Not 24/7]
 Lacrosse TV (720p)
 Laff More (1080p) [Geo-blocked]
-Las Vegas Tonight with Dale Davidson (1080p)
+Lake Havasu City 4 (360p)
 LATV (1080p) [Geo-blocked]
 Law & Crime (720p)
 Lego Channel (1080p)
@@ -588,6 +584,7 @@ LEGO Kids TV
 Leominster TV Educational (720p)
 Leominster TV Government (720p)
 Leominster TV Public (720p) [Not 24/7]
+Lex TV (720p)
 LifevisionTV (406p) [Not 24/7]
 Little Stars Universe
 Live Music
@@ -611,6 +608,7 @@ Lucky Dog (720p)
 Maawj TV (1080p)
 Mad Dog and Merrill (540p) [Not 24/7]
 Made In Hollywood (720p)
+MaEzer Semay TV (1080p)
 MagellanTV Now (1080p)
 Magnificent Movies Network
 Majestad TV (480p) [Not 24/7]
@@ -707,8 +705,8 @@ NEW K.MOVIES (1080p)
 News of the World USA (1080p)
 News12 Bronx (1080p) [Geo-blocked]
 News12 Conneticut (1080p) [Geo-blocked]
-News12 Long Island (1080p) [Geo-blocked]
-News12+ Long Island (1080p) [Geo-blocked]
+News12 Westchester (1080p) [Geo-blocked]
+News12+ Connecticut (1080p) [Geo-blocked]
 Newsmax 2 (1080p)
 Newsmax 2 KPVM-LD (484p)
 Newsmax TV (720p)
@@ -748,7 +746,6 @@ Outlaw WGGS-TV (720p)
 Outside TV (1080p)
 OWN (720p)
 Pac-12 Insider (1080p)
-Pacific Island Network (1080p)
 Palm Beaches TV (720p)
 Paramount Movie Channel
 Paramount Network (United States) (1080p)
@@ -783,13 +780,13 @@ PCT Channel 26 (720p)
 PCT Channel 27 (720p)
 PCTV 26 (480p)
 PCTV 28 (480p)
-People Are Awesome (1080p)
 Peppa Pig
 Perry Mason
 Pets.TV (720p)
 PGA Tour (1080p)
 PhillyCAM (720p)
 PHLgovTV (720p)
+PHXTV (720p)
 Pickleball TV (1080p) [Geo-blocked]
 PixL TV (720p)
 Placid (1080p) [Not 24/7]
@@ -866,6 +863,7 @@ Real Wild (1080p)
 Recipe.TV (720p)
 Red Apple 21 (480p) [Not 24/7]
 RedADvenir TV KSCE (360p)
+Reelz (720p)
 Reelz Famous & Infamous (1080p)
 Retro TV (720p) [Geo-blocked]
 Retro vision TV (720p) [Not 24/7]
@@ -911,6 +909,7 @@ SFGovTV (720p)
 SFGovTV2 (720p)
 SGTN-49 (720p)
 Shalom America (720p) [Not 24/7]
+Shemaroo Bollywood (1080p)
 Shop LC (1080p)
 Shout! Factory TV (1080p)
 Showtime Family Zone (720p)
@@ -1090,7 +1089,6 @@ Universal Cinema (1080p)
 Unsolved Mysteries (720p)
 USA TODAY (1080p)
 VBS TV (480p) [Not 24/7]
-Vegas Life TV (1080p)
 Velayat TV Network (480p)
 Venevision Internacional (720p)
 Vevo '70s (1080p)
@@ -1125,6 +1123,7 @@ We TV (1080p)
 WeatherNation (1080p)
 WeatherSpy (United States) (720p)
 Weeds & Nurse Jackie (720p)
+WeHoTV (360p)
 Western TV
 Westerns 4U (1080p)
 WFTS-TV 32.1 (1080p)
