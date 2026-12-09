@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1162 channels currently shown in the app
-(excluded: 61 non-English, 74 manually, 236 not responding)
+1165 channels currently shown in the app
+(excluded: 61 non-English, 74 manually, 233 not responding)
 ============================================================
 
 00s Replay
@@ -110,7 +110,11 @@ AKC TV Puppies (1080p)
 Al-Fady TV (1080p) [Not 24/7]
 Al-Mahdi TV (1080p)
 Aliento Vision (720p) [Not 24/7]
+Alkarma TV Family (1080p) [Not 24/7]
+Alkarma TV Middle East (1080p) [Not 24/7]
 Alkarma TV North America & Canada (1080p) [Not 24/7]
+Alkarma TV Praise (720p) [Not 24/7]
+Alkarma TV Talmaza Discipleship (1080p) [Not 24/7]
 Alkarma TV Youth & English (1080p) [Not 24/7]
 All Reality by WE tv (1080p)
 All Weddings WE tv (1080p)
@@ -498,6 +502,7 @@ Heartland Web
 HerSphere (1080p) [Geo-blocked]
 Hi-YAH! (1080p)
 High Vision TV (1080p) [Not 24/7]
+Hillsborough TV (360p)
 His Glory TV (1080p)
 History (United States) (720p)
 History Hit (1080p)
@@ -561,7 +566,6 @@ Kern County TV (720p)
 Kevin Hart's LOL! Network (1080p) [Geo-blocked]
 Kids Movie Club
 KidsFlix (1080p) [Not 24/7]
-KIIO-LD 10.1
 KIIO-LD 10.4 (480p)
 KMCT-TV 39.1
 KNOV-CD 41.1 (720p)
@@ -577,6 +581,7 @@ La Voz de Jesus HD (720p) [Not 24/7]
 Lacrosse TV (720p)
 Laff More (1080p) [Geo-blocked]
 Lake Havasu City 4 (360p)
+Las Vegas Tonight with Dale Davidson (1080p)
 LATV (1080p) [Geo-blocked]
 Law & Crime (720p)
 Lego Channel (1080p)
@@ -634,7 +639,6 @@ MCN6 Music Channel (1080p) [Not 24/7]
 MCPSS TV (720p)
 Mega Extreno HD (720p)
 Merit Street (1080p)
-MeTV Toons
 Midnight Pulp (1080p)
 Midpen Media Center Channel 26 (720p)
 Midpen Media Center Channel 28 (720p)
@@ -703,10 +707,7 @@ NCTV79 (1080p)
 NEW K-POP (1080p)
 NEW K.MOVIES (1080p)
 News of the World USA (1080p)
-News12 Bronx (1080p) [Geo-blocked]
 News12 Conneticut (1080p) [Geo-blocked]
-News12 Westchester (1080p) [Geo-blocked]
-News12+ Connecticut (1080p) [Geo-blocked]
 Newsmax 2 (1080p)
 Newsmax 2 KPVM-LD (484p)
 Newsmax TV (720p)
@@ -746,6 +747,7 @@ Outlaw WGGS-TV (720p)
 Outside TV (1080p)
 OWN (720p)
 Pac-12 Insider (1080p)
+Pacific Island Network (1080p)
 Palm Beaches TV (720p)
 Paramount Movie Channel
 Paramount Network (United States) (1080p)
@@ -780,6 +782,7 @@ PCT Channel 26 (720p)
 PCT Channel 27 (720p)
 PCTV 26 (480p)
 PCTV 28 (480p)
+People Are Awesome (1080p)
 Peppa Pig
 Perry Mason
 Pets.TV (720p)
@@ -961,7 +964,6 @@ TAP TV Channel 24 (720p)
 TAP TV Channel 25 (720p)
 Tastemade (1080p)
 Tastemade Travel (1080p)
-TBN Armenia (1080p)
 TBN Pacific
 TBN Ukraine (720p)
 TBS (720p) [Geo-blocked]
@@ -1089,6 +1091,7 @@ Universal Cinema (1080p)
 Unsolved Mysteries (720p)
 USA TODAY (1080p)
 VBS TV (480p) [Not 24/7]
+Vegas Life TV (1080p)
 Velayat TV Network (480p)
 Venevision Internacional (720p)
 Vevo '70s (1080p)
