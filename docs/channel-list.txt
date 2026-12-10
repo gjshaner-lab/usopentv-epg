@@ -1,5 +1,5 @@
 US Open TV -- Channel List
-1165 channels currently shown in the app
+1163 channels currently shown in the app
 (excluded: 61 non-English, 74 manually, 233 not responding)
 ============================================================
 
@@ -110,11 +110,7 @@ AKC TV Puppies (1080p)
 Al-Fady TV (1080p) [Not 24/7]
 Al-Mahdi TV (1080p)
 Aliento Vision (720p) [Not 24/7]
-Alkarma TV Family (1080p) [Not 24/7]
-Alkarma TV Middle East (1080p) [Not 24/7]
 Alkarma TV North America & Canada (1080p) [Not 24/7]
-Alkarma TV Praise (720p) [Not 24/7]
-Alkarma TV Talmaza Discipleship (1080p) [Not 24/7]
 Alkarma TV Youth & English (1080p) [Not 24/7]
 All Reality by WE tv (1080p)
 All Weddings WE tv (1080p)
@@ -145,6 +141,7 @@ Antiques Roadshow UK (1080p)
 Are We There Yet? (1080p)
 Armenia 1 America (1080p)
 ARTFLIX Movie Classics (720p)
+ARTN TV (1080p) [Not 24/7]
 Aspire TV Life (1080p)
 At Home with Family Handyman (720p)
 ATL 26
@@ -159,7 +156,6 @@ AWE International (720p)
 AWE Plus (720p)
 AWE Plus KPVM-LD (484p)
 Baby Shark TV (1080p)
-BabyFirst (720p)
 Backstage (1080p)
 Bar Rescue
 Bark TV (1080p)
@@ -234,7 +230,6 @@ Car Chase (720p)
 Cars.TV (720p)
 Cartoon Network (United States) [Not 24/7;Geo-blocked]
 Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]
-Cartoon Network (United States) West (1080p) [Geo-blocked]
 Catholic Faith Network (720p)
 Catholic TV (1080p)
 CBN Family (1080p)
@@ -318,7 +313,6 @@ CMC-USA Country Music Channel (720p)
 CMT (720p)
 CMT Equal Play (720p)
 CMTV (720p)
-CNN HD (720p) [Geo-blocked]
 CNN Headlines (1080p) [Geo-blocked]
 CNN Originals (1080p)
 Comedy Central (United States) (1080p)
@@ -504,7 +498,6 @@ Hi-YAH! (1080p)
 High Vision TV (1080p) [Not 24/7]
 Hillsborough TV (360p)
 His Glory TV (1080p)
-History (United States) (720p)
 History Hit (1080p)
 HLN (720p)
 HMI PROMZ NEWS (720p)
@@ -536,7 +529,6 @@ INSP (720p)
 Instant Saga
 InTouch+ (1080p) [Geo-blocked]
 Investiga US
-Investigation Discovery (United States) (1080p) [Geo-blocked]
 INWILD (1080p)
 ION Plus (1080p)
 ION TV (1080p)
@@ -566,6 +558,7 @@ Kern County TV (720p)
 Kevin Hart's LOL! Network (1080p) [Geo-blocked]
 Kids Movie Club
 KidsFlix (1080p) [Not 24/7]
+KIIO-LD 10.1
 KIIO-LD 10.4 (480p)
 KMCT-TV 39.1
 KNOV-CD 41.1 (720p)
@@ -639,6 +632,7 @@ MCN6 Music Channel (1080p) [Not 24/7]
 MCPSS TV (720p)
 Mega Extreno HD (720p)
 Merit Street (1080p)
+MeTV Toons
 Midnight Pulp (1080p)
 Midpen Media Center Channel 26 (720p)
 Midpen Media Center Channel 28 (720p)
@@ -681,7 +675,6 @@ NAT TV (1080p)
 Natick Education Channel (720p)
 Natick Government Channel (720p)
 Natick Public Access Channel (720p)
-National Geographic (United States) (720p)
 NBA TV (720p)
 NBC Comedy Vault (1080p)
 NBC KJRH-TV (1080p)
@@ -707,7 +700,16 @@ NCTV79 (1080p)
 NEW K-POP (1080p)
 NEW K.MOVIES (1080p)
 News of the World USA (1080p)
-News12 Conneticut (1080p) [Geo-blocked]
+News12 Bronx (1080p) [Geo-blocked]
+News12 Brooklyn (720p) [Geo-blocked]
+News12 Hudson Valley (1080p) [Geo-blocked]
+News12 Long Island (1080p) [Geo-blocked]
+News12 New Jersey (1080p) [Geo-blocked]
+News12 Westchester (1080p) [Geo-blocked]
+News12+ Connecticut (1080p) [Geo-blocked]
+News12+ Hudson Valley (1080p) [Geo-blocked]
+News12+ Long Island (1080p) [Geo-blocked]
+News12+ New Jersey (1080p) [Geo-blocked]
 Newsmax 2 (1080p)
 Newsmax 2 KPVM-LD (484p)
 Newsmax TV (720p)
@@ -715,7 +717,6 @@ Newsy (1080p)
 NFL Channel (720p)
 NHL Network (1080p)
 NHRA TV (1080p)
-Nick Jr. (United States) (720p)
 Nick Jr. Pluto TV (720p)
 Nickelodeon Pluto TV (720p)
 Nicktoons (United States) (720p)
@@ -752,7 +753,6 @@ Palm Beaches TV (720p)
 Paramount Movie Channel
 Paramount Network (United States) (1080p)
 Paramount+ Picks
-Pasco TV (480p)
 Payam Javan TV (720p) [Not 24/7]
 Payam-e-Afghan TV (480p) [Not 24/7]
 Payvand TV (United States) (720p)
@@ -964,6 +964,7 @@ TAP TV Channel 24 (720p)
 TAP TV Channel 25 (720p)
 Tastemade (1080p)
 Tastemade Travel (1080p)
+TBN Armenia (1080p)
 TBN Pacific
 TBN Ukraine (720p)
 TBS (720p) [Geo-blocked]
@@ -990,7 +991,6 @@ The Chat Show Channel (1080p)
 The City of Marina (720p)
 The Conners
 The Country Network (1080p)
-The CW KWCH-DT (1080p) [Geo-blocked]
 The CW WWBT (1080p) [Geo-blocked]
 The Design Network (1080p)
 The First TV (1080p)
@@ -1024,7 +1024,6 @@ Timeless TV
 Tin TV (720p)
 TLN KQSL (720p)
 TMZ (1080p) [Geo-blocked]
-TNT (United States) (720p) [Geo-blocked]
 TNT (United States) West (720p) [Geo-blocked]
 TODAY All Day (1080p)
 Tom And Jerry (720p) [Not 24/7]
@@ -1047,7 +1046,6 @@ TUTV (1080p)
 TV Hispanic [Not 24/7]
 TV Land Drama
 TV Land Sitcoms
-TV Panou (720p) [Not 24/7]
 TV4 (United States) (360p)
 TVE Internacional America HD (1080p) [Geo-blocked]
 TVS Bowling Network (720p)
