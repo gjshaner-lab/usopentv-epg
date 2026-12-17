@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1144 channels currently shown in the app
-(excluded: 62 non-English, 74 manually, 259 not responding)
+1158 channels currently shown in the app
+(excluded: 62 non-English, 74 manually, 244 not responding)
 ============================================================
 
 00s Replay
@@ -112,7 +112,11 @@ Al-Fady TV (1080p) [Not 24/7]
 Al-Mahdi TV (1080p)
 Aliento Vision (720p) [Not 24/7]
 Alkalema TV (1080p)
+Alkarma TV Family (1080p) [Not 24/7]
+Alkarma TV Middle East (1080p) [Not 24/7]
 Alkarma TV North America & Canada (1080p) [Not 24/7]
+Alkarma TV Praise (720p) [Not 24/7]
+Alkarma TV Talmaza Discipleship (1080p) [Not 24/7]
 Alkarma TV Youth & English (1080p) [Not 24/7]
 All Reality by WE tv (1080p)
 All Weddings WE tv (1080p)
@@ -143,7 +147,6 @@ Antiques Roadshow UK (1080p)
 Are We There Yet? (1080p)
 Armenia 1 America (1080p)
 ARTFLIX Movie Classics (720p)
-ARTN TV (1080p) [Not 24/7]
 Aspire TV Life (1080p)
 At Home with Family Handyman (720p)
 ATL 26
@@ -233,6 +236,7 @@ Car Chase (720p)
 Cars.TV (720p)
 Cartoon Network (United States) [Not 24/7;Geo-blocked]
 Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]
+Cartoon Network (United States) West (1080p) [Geo-blocked]
 Catholic Faith Network (720p)
 Catholic TV (1080p)
 CBN Family (1080p)
@@ -316,6 +320,7 @@ CMC-USA Country Music Channel (720p)
 CMT (720p)
 CMT Equal Play (720p)
 CMTV (720p)
+CNN HD (720p) [Geo-blocked]
 CNN Headlines (1080p) [Geo-blocked]
 CNN Originals (1080p)
 Comedy Central (United States) (1080p)
@@ -369,8 +374,8 @@ Designated Survivor (1080p) [Geo-blocked]
 Destination America (720p)
 Discovery Channel (United States) (1080p)
 Discovery Turbo (United States) (720p)
+Disney XD (United States) (720p)
 District of Columbia Network (1080p)
-Diya TV (1080p)
 DKN (1080p)
 Doctor Who Classic (1080p)
 Dove Channel (1080p)
@@ -499,6 +504,7 @@ Hi-YAH! (1080p)
 High Vision TV (1080p) [Not 24/7]
 Hillsborough TV (360p)
 His Glory TV (1080p)
+History (United States) (720p)
 History Hit (1080p)
 HLN (1080p)
 HMI PROMZ NEWS (720p)
@@ -530,6 +536,7 @@ INSP (720p)
 Instant Saga
 InTouch+ (1080p) [Geo-blocked]
 Investiga US
+Investigation Discovery (United States) (1080p) [Geo-blocked]
 INWILD (1080p)
 ION Plus (1080p)
 ION TV (1080p)
@@ -674,6 +681,7 @@ NAT TV (1080p)
 Natick Education Channel (720p)
 Natick Government Channel (720p)
 Natick Public Access Channel (720p)
+National Geographic (United States) (720p)
 NBA TV (720p)
 NBC Comedy Vault (1080p)
 NBC KJRH-TV (1080p)
@@ -705,6 +713,7 @@ Newsmax TV (720p)
 NFL Channel (720p)
 NHL Network (1080p)
 NHRA TV (1080p)
+Nick Jr. (United States) (720p)
 Nick Jr. Pluto TV (720p)
 Nickelodeon Pluto TV (720p)
 Nicktoons (United States) (720p)
@@ -713,6 +722,7 @@ NMBTV (720p)
 NorCast Weather (1080p)
 Nosey (1080p)
 NOST (720p)
+Novelisima (1080p)
 NRBTV (720p)
 NTD TV English (1080p)
 OAN Plus (1080p)
@@ -770,6 +780,7 @@ PCT Channel 26 (720p)
 PCT Channel 27 (720p)
 PCTV 26 (480p)
 PCTV 28 (480p)
+People Are Awesome (1080p)
 Peppa Pig
 Perry Mason
 Pets.TV (720p)
@@ -912,6 +923,7 @@ SMCTV Channel 23 (720p)
 SMCTV Channel 24 (720p)
 SMCTV Channel 25 (720p)
 Smithsonian Channel Selects
+Smurf TV (1080p)
 Sonic TV (720p)
 Sony Movies (United States) (720p)
 Sound View Community Media (480p)
@@ -960,6 +972,8 @@ TED (1080p)
 Teen Mom
 Tempe 11
 Tennis Channel (1080p)
+Tennis Channel +2 (720p)
+Tennis Channel 2 (1080p)
 Teve Vida Network (480p) [Not 24/7]
 TG Junior (720p)
 The Addams Family
@@ -1006,6 +1020,7 @@ Timeless TV
 Tin TV (720p)
 TLN KQSL (720p)
 TMZ (1080p) [Geo-blocked]
+TNT (United States) (720p) [Geo-blocked]
 TNT (United States) West (720p) [Geo-blocked]
 TODAY All Day (1080p)
 Tom And Jerry (720p) [Not 24/7]
@@ -1056,7 +1071,6 @@ TVS Sports Bureau (720p)
 TVS Talk Network (360p)
 TVS Tally Ho (360p)
 TVS Tavern (480p)
-TVS Television Network (480p)
 TVS Travel Network (720p) [Not 24/7]
 TVS Turbo (360p)
 TVS Vintage Network (360p)
