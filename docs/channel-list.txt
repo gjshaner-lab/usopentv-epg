@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1210 channels currently shown in the app
-(excluded: 62 non-English, 73 manually, 193 not responding)
+1203 channels currently shown in the app
+(excluded: 62 non-English, 73 manually, 200 not responding)
 ============================================================
 
 00s Replay
@@ -135,7 +135,6 @@ America's Voice News (720p)
 American Heroes Channel (720p)
 American Horrors (480p)
 Ameritrade (1080p) [Not 24/7]
-AMGA TV (720p) [Not 24/7]
 AMP 1 (720p)
 AMP 2 (720p)
 Amu TV
@@ -490,6 +489,7 @@ Fox Weather WFLD (1080p) [Geo-blocked]
 Fox Weather WOFL (1080p)
 Free Speech TV (720p)
 Free Stuff (576p) [Not 24/7]
+Freeform (720p)
 FrightFlix (720p)
 FTF Sports (720p)
 Fubo Sports Network (1080p)
@@ -497,8 +497,6 @@ Fubo Sports Network HD (1080p)
 Fun Roads (720p)
 Funny AF
 Fuse (1080p)
-FXX (1080p)
-FYI (1080p)
 G10TV (1080p)
 Galxy TV (720p)
 Game Show Network (720p) [Not 24/7]
@@ -540,7 +538,6 @@ Heartland (720p)
 Heartland Web
 HerSphere (1080p) [Geo-blocked]
 Hi-YAH! (1080p)
-High Vision TV (1080p) [Not 24/7]
 Hillsborough TV (360p)
 His Glory TV (1080p)
 History Hit (1080p)
@@ -612,8 +609,6 @@ KIIO-LD 10.1
 KMCT-TV 39.1
 KNOV-CD 41.1 (720p)
 KNXV-TV 61.1 (1080p)
-KOCT Channel 18 (720p)
-KOCT Channel 19 (720p)
 KPVM-LD 25.1 (720p)
 KRGV-TV 5.2 (720p) [Geo-blocked]
 KSCE 38.1 (360p)
@@ -633,7 +628,6 @@ Leominster TV Educational (720p)
 Leominster TV Government (720p)
 Leominster TV Public (720p) [Not 24/7]
 Lex TV (720p)
-Lifetime Movies (1080p)
 LifevisionTV (406p) [Not 24/7]
 Little Stars Universe
 Live Music
@@ -823,7 +817,6 @@ PBS WNJT (1080p) [Not 24/7]
 PCT Channel 26 (720p)
 PCTV 26 (480p)
 PCTV 28 (480p)
-People Are Awesome (1080p)
 Peppa Pig
 Perry Mason
 Pets.TV (720p)
@@ -1064,6 +1057,7 @@ theDove TV (720p)
 TheGrio TV (720p)
 TheGrio TV FAST (1080p)
 This Old House (1080p)
+Thornton 8 (1080p)
 Three's Company
 Timeless TV
 Tin TV (720p)
@@ -1212,4 +1206,3 @@ YTA TV (720p)
 Yu-Gi-Oh! (1080p)
 Yuma Channel 72 (1080p)
 Yuma Channel 73 (1080p)
-Yuma77
