@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1158 channels currently shown in the app
-(excluded: 62 non-English, 74 manually, 244 not responding)
+1150 channels currently shown in the app
+(excluded: 62 non-English, 73 manually, 253 not responding)
 ============================================================
 
 00s Replay
@@ -147,7 +147,6 @@ Armenia 1 America (1080p)
 ARTFLIX Movie Classics (720p)
 Aspire TV Life (1080p)
 At Home with Family Handyman (720p)
-ATL 26
 Atlanta Channel (720p)
 Atlas (480p)
 ATXN1 (1080p)
@@ -216,6 +215,7 @@ Bounce XL (1080p)
 BPX TV Radio (720p)
 Brat TV (1080p)
 Bravo (720p)
+BritBox Mysteries (1080p)
 Business Rockstars (720p)
 BUTV10 (1080p) [Not 24/7]
 Buzzr (1080p)
@@ -274,7 +274,6 @@ CBS WTVR-TV (1080p)
 CBS WVLT-TV (1080p) [Geo-blocked]
 CC-TV (720p)
 Celebrity Name Game (1080p) [Geo-blocked]
-Celebrity Scene TV (720p)
 Cerritos TV3 (360p)
 CFM TV Channel 98 (360p)
 Channel 10 (United States) (720p)
@@ -320,6 +319,7 @@ CMTV (720p)
 CNN HD (720p) [Geo-blocked]
 CNN Headlines (1080p) [Geo-blocked]
 CNN Originals (1080p)
+Cold Case Files (1080p) [Geo-blocked]
 Comedy Central (United States) (1080p)
 Comedy Central Animation
 Comedy Central Pluto TV
@@ -375,6 +375,7 @@ District of Columbia Network (1080p)
 Diya TV (1080p)
 DKN (1080p)
 Doctor Who Classic (1080p)
+Dog the Bounty Hunter (720p)
 Dove Channel (1080p)
 Dr. Gene Scott (1080p)
 DraftKings Network (1080p)
@@ -383,6 +384,7 @@ Duck Hunting TV (1080p)
 Dungeon TV (720p)
 Dynasty
 E! East (1080p)
+Ebony TV by Lionsgate (1080p) [Geo-blocked]
 Elbeshara GTV (1080p) [Not 24/7]
 Elevation Church Network (1080p)
 Entertainment Tonight (1080p)
@@ -404,7 +406,6 @@ Fast TV (720p)
 Fear Factor (1080p)
 Feel Good Drama
 Fernandina Beach Channel (720p) [Not 24/7]
-FGTV (United States)
 Fierro a Fondo TV (1080p)
 FilmRise Forensic Files (720p) [Geo-blocked]
 FINTECH.TV (1080p)
@@ -453,7 +454,6 @@ Fox Weather WFLD (1080p) [Geo-blocked]
 Fox Weather WOFL (1080p)
 Free Speech TV (720p)
 Free Stuff (576p) [Not 24/7]
-Freeform (720p)
 FrightFlix (720p)
 FTF Sports (720p)
 Fubo Sports Network (1080p)
@@ -461,8 +461,6 @@ Fubo Sports Network HD (1080p)
 Fun Roads (720p)
 Funny AF
 Fuse (1080p)
-FXX (1080p)
-FYI (1080p)
 Galxy TV (720p)
 Game Show Network (720p) [Not 24/7]
 Garfield and Friends
@@ -470,9 +468,6 @@ GCN America (720p)
 GEB Network KBPX-LD (1080p)
 Gem Shopping Network (720p)
 Genesis Science Network (720p)
-Gillette Public Access Television Channel 189
-Gillette Public Access Television Channel 190
-Gillette Public Access Television Channel 192
 Girlfriends Films
 Glendale 11 AZ (360p)
 Global Fashion Channel (1080p)
@@ -489,7 +484,6 @@ Grit Xtra (1080p)
 Grjngo Western Movies (720p)
 Guangdong TV America
 Gunsmoke
-Hallmark Mystery (720p) [Geo-blocked]
 Happy Days
 HappyKids (1080p)
 Harmony Gospel Music TV (1080p)
@@ -529,6 +523,7 @@ I Love Lucy
 iCarly SD
 IFC (1080p)
 iHolyfield TV WHPS-CD (614p)
+Impact Network (720p)
 Impossible Quiz Show (1080p)
 In the Kitchen (720p)
 Ink Master
@@ -571,8 +566,6 @@ KIIO-LD 10.4 (480p)
 KMCT-TV 39.1
 KNOV-CD 41.1 (720p)
 KNXV-TV 61.1 (1080p)
-KOCT Channel 18 (720p)
-KOCT Channel 19 (720p)
 KPVM-LD 25.1 (720p)
 KRGV-TV 5.2 (720p) [Geo-blocked]
 KSCE 38.1 (360p)
@@ -591,7 +584,6 @@ Leominster TV Educational (720p)
 Leominster TV Government (720p)
 Leominster TV Public (720p) [Not 24/7]
 Lex TV (720p)
-Lifetime Movies (1080p)
 LifevisionTV (406p) [Not 24/7]
 Little Stars Universe
 Live Music
@@ -637,6 +629,7 @@ MCN6 Arts Channel (1080p) [Not 24/7]
 MCN6 Main Channel (1080p) [Not 24/7]
 MCN6 Music Channel (1080p) [Not 24/7]
 MCPSS TV (720p)
+Mega Extreno HD (720p)
 Merit Street (1080p)
 MeTV Toons
 Midnight Pulp (1080p)
@@ -750,7 +743,6 @@ Palm Beaches TV (720p)
 Paramount Movie Channel
 Paramount Network (United States) (1080p)
 Paramount+ Picks
-Pasco TV (480p)
 Payam Javan TV (720p) [Not 24/7]
 Payam-e-Afghan TV (480p) [Not 24/7]
 Payvand TV (United States) (720p)
@@ -1071,6 +1063,7 @@ TVS Sports Bureau (720p)
 TVS Talk Network (360p)
 TVS Tally Ho (360p)
 TVS Tavern (480p)
+TVS Television Network (480p)
 TVS Travel Network (720p) [Not 24/7]
 TVS Turbo (360p)
 TVS Vintage Network (360p)
@@ -1160,4 +1153,3 @@ YTA TV (720p)
 Yu-Gi-Oh! (1080p)
 Yuma Channel 72 (1080p)
 Yuma Channel 73 (1080p)
-Yuma77
