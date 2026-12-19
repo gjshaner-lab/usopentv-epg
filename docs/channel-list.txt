@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1155 channels currently shown in the app
-(excluded: 62 non-English, 73 manually, 249 not responding)
+1154 channels currently shown in the app
+(excluded: 62 non-English, 73 manually, 250 not responding)
 ============================================================
 
 00s Replay
@@ -130,6 +130,7 @@ America's Test Kitchen (720p)
 America's Voice (720p)
 America's Voice News (720p)
 American Heroes Channel (720p)
+American Horrors (480p)
 Ameritrade (1080p) [Not 24/7]
 AMGA TV (720p) [Not 24/7]
 AMP 1 (720p)
@@ -392,7 +393,6 @@ Entertainment Tonight (1080p)
 EntrepreneurTV (720p)
 ES.TV (720p)
 ESNE TV (720p)
-ESPN (United States) HD (720p)
 ESPN 2 HD (720p)
 ESPNU HD (720p)
 EWTN (United States) (720p) [Geo-blocked]
@@ -879,7 +879,6 @@ Roar KCWX (720p) [Not 24/7]
 Roar KOKI-TV (1080p)
 Roar WTVF (1080p)
 RTH-TV1 (1080p)
-RTN Chicago (480p)
 RTR-Planeta US (720p) [Geo-blocked]
 Runtime (720p)
 RVTV (1080p)
