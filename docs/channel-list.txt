@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1154 channels currently shown in the app
-(excluded: 62 non-English, 73 manually, 250 not responding)
+1163 channels currently shown in the app
+(excluded: 62 non-English, 73 manually, 235 not responding)
 ============================================================
 
 00s Replay
@@ -72,6 +72,7 @@ ABN Bible Movies Channel (720p)
 Absolute Reality by WE TV (1080p)
 Acapulco Shore US
 ACC Digital Network (1080p)
+ACC Network (1080p)
 Access Humboldt (1080p)
 Access Nashua (720p)
 AccessVision Channel 16 (720p)
@@ -109,6 +110,7 @@ AKC TV (1080p)
 AKC TV Meet the Breeds (1080p)
 AKC TV Puppies (1080p)
 Al-Fady TV (1080p) [Not 24/7]
+Al-Mahdi TV (1080p)
 Aliento Vision (720p) [Not 24/7]
 Alkalema TV (1080p)
 Alkarma TV Family (1080p) [Not 24/7]
@@ -169,6 +171,7 @@ BATV Educational Channel (1080p)
 BATV Government Channel (1080p)
 BATV Public Channel (1080p)
 Baywatch
+BBC America (1080p)
 BBC Drama US (1080p)
 BBC Earth US (1080p)
 BBC Food (1080p)
@@ -372,7 +375,9 @@ DerryTV 23 (720p)
 Designated Survivor (1080p) [Geo-blocked]
 Destination America (720p)
 Discovery Channel (United States) (1080p)
+Discovery Science (United States) (1080p)
 Discovery Turbo (United States) (720p)
+Disney Junior (United States) (720p) [Not 24/7]
 District of Columbia Network (1080p)
 Diya TV (1080p)
 DKN (1080p)
@@ -393,7 +398,9 @@ Entertainment Tonight (1080p)
 EntrepreneurTV (720p)
 ES.TV (720p)
 ESNE TV (720p)
+ESPN (United States) (720p) [Geo-blocked]
 ESPN 2 HD (720p)
+ESPN Deportes (1080p)
 ESPNU HD (720p)
 EWTN (United States) (720p) [Geo-blocked]
 Extrema TV (United States) (720p)
@@ -418,43 +425,44 @@ FNX KVCR-DT [Geo-blocked]
 Food Network (United States) (720p)
 Forensic Files
 Forever Kids
-Fox (United States) KBSI (720p) [Not 24/7]
-Fox (United States) KCPQ (1080p)
-Fox (United States) KDFW (1080p)
-Fox (United States) KMSP-TV (1080p) [Geo-blocked]
-Fox (United States) KRIV (1080p)
-Fox (United States) KSAZ-TV (1080p)
-Fox (United States) KSTU (1080p)
-Fox (United States) KTBC (1080p)
-Fox (United States) KTTV (1080p)
-Fox (United States) KVVU-TV (1080p) [Geo-blocked]
-Fox (United States) WAGA-TV (1080p)
-Fox (United States) WALA-TV (1080p) [Geo-blocked]
-Fox (United States) WBRC (1080p) [Geo-blocked]
-Fox (United States) WDRB (1080p)
-Fox (United States) WFTX-TV (720p)
-Fox (United States) WFXT (1080p) [Geo-blocked]
-Fox (United States) WHBQ-TV (1080p)
-Fox (United States) WHNS (1080p) [Geo-blocked]
-Fox (United States) WITI (1080p)
-Fox (United States) WJBK (1080p)
-Fox (United States) WNYW (1080p)
-Fox (United States) WTTG (1080p)
-Fox (United States) WTVT (1080p)
-Fox (United States) WTXF-TV (1080p)
-Fox (United States) WVUE-DT (1080p) [Geo-blocked]
-Fox (United States) WXIX-TV (1080p) [Geo-blocked]
-Fox (United States) WXMI (1080p)
-Fox (United States) WXXV-TV (720p)
+Fox KBSI (720p) [Not 24/7]
+Fox KCPQ (1080p)
+Fox KDFW (1080p)
+Fox KMSP-TV (1080p) [Geo-blocked]
+Fox KRIV (1080p)
+Fox KSAZ-TV (1080p)
+Fox KSTU (1080p)
+Fox KTBC (1080p)
+Fox KTTV (1080p)
+Fox KVVU-TV (1080p) [Geo-blocked]
 Fox News Radio (720p)
 Fox Soul (1080p)
 Fox Sports 1 (720p)
+Fox WAGA-TV (1080p)
+Fox WALA-TV (1080p) [Geo-blocked]
+Fox WBRC (1080p) [Geo-blocked]
+Fox WDRB (1080p)
 Fox Weather (1080p)
 Fox Weather KTVU (1080p)
 Fox Weather WFLD (1080p) [Geo-blocked]
 Fox Weather WOFL (1080p)
+Fox WFTX-TV (720p)
+Fox WFXT (1080p) [Geo-blocked]
+Fox WHBQ-TV (1080p)
+Fox WHNS (1080p) [Geo-blocked]
+Fox WITI (1080p)
+Fox WJBK (1080p)
+Fox WNYW (1080p)
+Fox WTTG (1080p)
+Fox WTVT (1080p)
+Fox WTXF-TV (1080p)
+Fox WVUE-DT (1080p) [Geo-blocked]
+Fox WXIX-TV (1080p) [Geo-blocked]
+Fox WXMI (1080p)
+Fox WXXV-TV (720p)
 Free Speech TV (720p)
 Free Stuff (576p) [Not 24/7]
+Freeform (720p)
 FrightFlix (720p)
 FTF Sports (720p)
 Fubo Sports Network (1080p)
@@ -462,6 +470,7 @@ Fubo Sports Network HD (1080p)
 Fun Roads (720p)
 Funny AF
 Fuse (1080p)
+FXX (1080p)
 Galxy TV (720p)
 Game Show Network (720p) [Not 24/7]
 Garfield and Friends
@@ -575,6 +584,7 @@ KSCE 38.3 (360p)
 KVTN-DT 25.1 (720p)
 La Voz de Jesus HD (720p) [Not 24/7]
 Lacrosse TV (720p)
+Laff (576p)
 Laff More (1080p) [Geo-blocked]
 Lake Havasu City 4 (360p)
 Las Vegas Tonight with Dale Davidson (1080p)
@@ -586,6 +596,7 @@ Leominster TV Educational (720p)
 Leominster TV Government (720p)
 Leominster TV Public (720p) [Not 24/7]
 Lex TV (720p)
+Lifetime Movies (1080p)
 LifevisionTV (406p) [Not 24/7]
 Little Stars Universe
 Live Music
@@ -710,6 +721,7 @@ NHL Network (1080p)
 NHRA TV (1080p)
 Nick Jr. (United States) (720p)
 Nick Jr. Pluto TV (720p)
+Nickelodeon (United States) (1080p)
 Nickelodeon Pluto TV (720p)
 Nicktoons (United States) (720p)
 Ninja Kidz TV (1080p)
@@ -726,7 +738,6 @@ Olelo 49 (720p)
 Olelo 53 (720p)
 Olelo 54 (720p)
 Olelo 55 (720p)
-Omid e Iran TV
 On Patrol: Live (1080p)
 One America News Network (720p)
 One Piece
@@ -879,6 +890,7 @@ Roar KCWX (720p) [Not 24/7]
 Roar KOKI-TV (1080p)
 Roar WTVF (1080p)
 RTH-TV1 (1080p)
+RTN Chicago (480p)
 RTR-Planeta US (720p) [Geo-blocked]
 Runtime (720p)
 RVTV (1080p)
@@ -1066,7 +1078,6 @@ TVS Sports Bureau (720p)
 TVS Talk Network (360p)
 TVS Tally Ho (360p)
 TVS Tavern (480p)
-TVS Television Network (480p)
 TVS Travel Network (720p) [Not 24/7]
 TVS Turbo (360p)
 TVS Vintage Network (360p)
@@ -1094,7 +1105,6 @@ Vevo Pop (1080p)
 Vevo R&B (1080p)
 Vevo Retro Rock (1080p)
 Vevo True School Hip-Hop
-VH010 (1080p)
 VH1 (1080p)
 VH1 Queens of Reality
 VICE TV (1080p)
@@ -1144,7 +1154,6 @@ WPS-TV (360p)
 WSOC Now (1080p) [Geo-blocked]
 WVCU-LP (1080p)
 WVVH-CD 18.1 (720p)
-WWON-TV Channel 48
 XFC TV (720p)
 Xplore TV (1080p)
 Yahoo! Finance (1080p)
