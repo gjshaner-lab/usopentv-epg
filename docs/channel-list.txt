@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1164 channels currently shown in the app
-(excluded: 62 non-English, 73 manually, 239 not responding)
+1159 channels currently shown in the app
+(excluded: 62 non-English, 73 manually, 244 not responding)
 ============================================================
 
 00s Replay
@@ -126,7 +126,6 @@ Almagd TV Middle East (1080p) [Not 24/7]
 Always Funny Videos (720p)
 Amazing Facts TV (1080p)
 AMC Thrillers (1080p)
-America TeVe (1080p)
 America's Next Top Model
 America's Test Kitchen (720p)
 America's Voice (720p)
@@ -134,7 +133,6 @@ America's Voice News (720p)
 American Heroes Channel (720p)
 American Horrors (480p)
 Ameritrade (1080p) [Not 24/7]
-AMGA TV (720p) [Not 24/7]
 AMP 1 (720p)
 AMP 2 (720p)
 Amu TV
@@ -470,7 +468,6 @@ Fun Roads (720p)
 Funny AF
 Fuse (1080p)
 FX (United States) (720p)
-FYI (1080p)
 Galxy TV (720p)
 Game Show Network (720p) [Not 24/7]
 Garfield and Friends
@@ -596,7 +593,6 @@ Leominster TV Educational (720p)
 Leominster TV Government (720p)
 Leominster TV Public (720p) [Not 24/7]
 Lex TV (720p)
-Lifetime Movies (1080p)
 LifevisionTV (406p) [Not 24/7]
 Little Stars Universe
 Live Music
@@ -646,6 +642,9 @@ Merit Street (1080p)
 MeTV Toons
 Midnight Pulp (1080p)
 Midpen Media Center Channel 26 (720p)
+Midpen Media Center Channel 28 (720p)
+Midpen Media Center Channel 29 (720p)
+Midpen Media Center Channel 30 (720p)
 Midpen Media Center Channel 75 (720p)
 Midsomer Murders (1080p)
 Mission Impossible
@@ -727,7 +726,6 @@ NorCast Weather (1080p)
 Nosey (1080p)
 NOST (720p)
 Novelisima (1080p)
-NRBTV (720p)
 NTD TV English (1080p)
 OAN Plus (1080p)
 OCN TV
@@ -941,7 +939,6 @@ SPTV (360p)
 Stadium (1080p)
 Star Action (720p)
 Star Channel International (720p)
-STAR RADIO SHOW TV (1080p)
 Star Trek US
 Star Trek: Deep Space Nine
 Star Trek: The Next Generation
@@ -1031,7 +1028,6 @@ TODAY All Day (1080p)
 Tom And Jerry (720p) [Not 24/7]
 Toon Time (576p)
 Toonami Aftermath (480p)
-Toonami Aftermath West (480p)
 Top Stories by Newsy (720p)
 Tosh.0
 Totally Turtles
@@ -1048,7 +1044,6 @@ TUTV (1080p)
 TV Hispanic [Not 24/7]
 TV Land Drama
 TV Land Sitcoms
-TV Panou (720p) [Not 24/7]
 TV4 (United States) (360p)
 TVE Internacional America HD (1080p) [Geo-blocked]
 TVS Bowling Network (720p)
