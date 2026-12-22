@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1175 channels currently shown in the app
-(excluded: 62 non-English, 73 manually, 246 not responding)
+1172 channels currently shown in the app
+(excluded: 62 non-English, 73 manually, 248 not responding)
 ============================================================
 
 00s Replay
@@ -214,6 +214,7 @@ Botflix Kids (1080p)
 Botflix News Network (1080p)
 Botflix Radioo (1080p)
 Botflix TV (1080p)
+Bounce (720p)
 Bounce XL (1080p)
 BPX TV Radio (720p)
 Brat TV (1080p)
@@ -232,7 +233,6 @@ CAN TV27 (1080p)
 CAN TV36 (1080p)
 Canal de la Fe (720p)
 Canela TV (1080p)
-Car Chase (720p)
 Cars.TV (720p)
 Cartoon Network (United States) (1080p)
 Catholic Faith Network (720p)
@@ -322,7 +322,6 @@ CNN Headlines (1080p) [Geo-blocked]
 CNN Originals (1080p)
 Cold Case Files (1080p) [Geo-blocked]
 Comedy Central (United States) (1080p)
-Comedy Central Animation
 Comedy Central Pluto TV
 Comedy Dynamics (1080p)
 Comedy.TV (720p)
@@ -357,7 +356,6 @@ Cypress Channel 36 (360p)
 Danger TV (1080p)
 Dare To Dream Network (720p)
 Dark Matter TV (1080p)
-Dating Disasters
 Daystar TV (1080p)
 Daystar TV Espanol (720p)
 Daystar TV WSLF-LD (720p)
@@ -374,7 +372,8 @@ Destination America (720p)
 Discovery Channel (United States) (1080p)
 Discovery Science (United States) (1080p)
 Discovery Turbo (United States) (720p)
-Disney Channel (United States) (1080p)
+Disney Channel (United States) (720p)
+Disney Junior (United States) (720p)
 Disney XD (United States) (720p)
 District of Columbia Network (1080p)
 Diya TV (1080p)
@@ -465,7 +464,6 @@ Fox WXIX-TV (1080p) [Geo-blocked]
 Fox WXMI (1080p)
 Fox WXXV-TV (720p)
 Free Speech TV (720p)
-Free Stuff (576p) [Not 24/7]
 Freeform (480p)
 FrightFlix (720p)
 FTF Sports (720p)
@@ -578,7 +576,6 @@ Kevin Hart's LOL! Network (1080p) [Geo-blocked]
 Kids Movie Club
 KidsFlix (1080p) [Not 24/7]
 KIIO-LD 10.1
-KIIO-LD 10.4 (480p)
 KMCT-TV 39.1
 KNOV-CD 41.1 (720p)
 KNXV-TV 61.1 (1080p)
@@ -726,7 +723,6 @@ NHL Network (1080p)
 NHRA TV (1080p)
 Nick Jr. (United States) (1080p)
 Nick Jr. Pluto TV (720p)
-Nickelodeon (United States) (1080p)
 Nickelodeon Pluto TV (720p)
 Nicktoons (United States) (720p)
 Ninja Kidz TV (1080p)
@@ -1089,6 +1085,7 @@ TVS Sports Bureau (720p)
 TVS Talk Network (360p)
 TVS Tally Ho (360p)
 TVS Tavern (480p)
+TVS Television Network (480p)
 TVS Travel Network (720p) [Not 24/7]
 TVS Turbo (360p)
 TVS Vintage Network (360p)
