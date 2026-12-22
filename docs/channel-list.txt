@@ -101,6 +101,7 @@ Adult Swim The Eric Andre Show (1080p) [Not 24/7;Geo-blocked]
 Adult Swim The Venture Bros (1080p) [Geo-blocked]
 Adult Swim West (720p) [Not 24/7;Geo-blocked]
 Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked]
+AFTV (1080p)
 AFV (1080p)
 Akaku 53 (1080p)
 Akaku 54 (1080p)
@@ -551,7 +552,6 @@ INSP (720p)
 Instant Saga
 InTouch+ (1080p) [Geo-blocked]
 Investiga US
-Investigation Discovery (1080p) [Geo-blocked]
 INWILD (1080p)
 ION Plus (1080p)
 ION TV (1080p)
@@ -615,8 +615,9 @@ LLBN His Word (720p)
 Local Now (720p) [Geo-blocked]
 Localish (1080p)
 Logo Pluto TV
+Logos TV (1080p) [Not 24/7]
+Logos TV (1080p) [Not 24/7]
 Logos TV English (1080p) [Not 24/7]
-Logos TV Kids (720p) [Not 24/7]
 Lone Star (1080p)
 Love & Hip Hop
 Love Pets (1080p)
@@ -678,6 +679,7 @@ MRVTV Channel 44 (720p)
 MRVTV Channel 45 (720p)
 MST3K (1080p)
 MTC
+MTV (1080p)
 MTV Biggest Pop (1080p)
 MTV Live (1080p)
 MTV Pluto TV
@@ -1044,9 +1046,7 @@ TLN KQSL (720p)
 TMZ (1080p) [Geo-blocked]
 TNT (720p) [Geo-blocked]
 TNT West (720p) [Geo-blocked]
-TODAY All Day (1080p)
 Tom And Jerry (720p) [Not 24/7]
-Toon Time (576p)
 Toonami Aftermath (480p)
 Toonami Aftermath West (480p)
 Top Stories by Newsy (720p)
