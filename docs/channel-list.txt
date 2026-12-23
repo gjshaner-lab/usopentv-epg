@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1183 channels currently shown in the app
-(excluded: 61 non-English, 72 manually, 233 not responding)
+1190 channels currently shown in the app
+(excluded: 61 non-English, 72 manually, 226 not responding)
 ============================================================
 
 00s Replay
@@ -134,6 +134,7 @@ America's Voice News (720p)
 American Heroes Channel (1080p)
 American Horrors (480p)
 Ameritrade (1080p) [Not 24/7]
+AMGA TV (720p) [Not 24/7]
 AMP 1 (720p)
 AMP 2 (720p)
 Amu TV
@@ -210,6 +211,8 @@ BMC-HD TV (720p)
 bon appetit (1080p)
 Bonanza
 Boomerang (United States) (720p)
+Botflix Kids (1080p)
+Botflix News Network (1080p)
 Botflix Radioo (1080p)
 Botflix TV (1080p)
 Bounce (720p)
@@ -234,6 +237,7 @@ Canela TV (1080p)
 Car Chase (720p)
 Cars.TV (720p)
 Cartoon Network (United States) (1080p)
+Cartoon Network (United States) West (1080p) [Geo-blocked]
 Catholic Faith Network (720p)
 Catholic TV (1080p)
 CBN Family (1080p)
@@ -317,6 +321,7 @@ CMC-USA Country Music Channel (720p)
 CMT (1080p)
 CMT Equal Play (720p)
 CMTV (720p)
+CNN HD (720p) [Geo-blocked]
 CNN Headlines (1080p) [Geo-blocked]
 CNN Originals (1080p)
 Cold Case Files (1080p) [Geo-blocked]
@@ -423,6 +428,7 @@ FilmRise Forensic Files (720p) [Geo-blocked]
 FINTECH.TV (1080p)
 Flicks of Fury
 Flowers TV USA (396p)
+FMH Movies (1080p)
 FNX (1080p)
 FNX KVCR-DT [Geo-blocked]
 Food Network (United States) (720p)
@@ -518,6 +524,7 @@ Hi-YAH! (1080p)
 High Vision TV (1080p) [Not 24/7]
 Hillsborough TV (360p)
 His Glory TV (1080p)
+History (United States) (720p)
 History Hit (1080p)
 HLN (1080p)
 HMI PROMZ NEWS (720p)
@@ -550,6 +557,7 @@ INSP (720p)
 Instant Saga
 InTouch+ (1080p) [Geo-blocked]
 Investiga US
+Investigation Discovery (United States) (1080p) [Geo-blocked]
 INWILD (1080p)
 ION Plus (1080p)
 ION TV (1080p)
@@ -579,8 +587,6 @@ Kern County TV (720p)
 Kevin Hart's LOL! Network (1080p) [Geo-blocked]
 Kids Movie Club
 KidsFlix (1080p) [Not 24/7]
-KIIO-LD 10.1
-KIIO-LD 10.4 (480p)
 KMCT-TV 39.1
 KNOV-CD 41.1 (720p)
 KNXV-TV 61.1 (1080p)
@@ -694,6 +700,7 @@ NAT TV (1080p)
 Natick Education Channel (720p)
 Natick Government Channel (720p)
 Natick Public Access Channel (720p)
+National Geographic (United States) (720p)
 National Geographic Wild (United States) (1080p)
 NBA TV (720p)
 NBC Comedy Vault (1080p)
@@ -717,7 +724,6 @@ NBC WTMJ-TV (1080p)
 NBC WTVJ (1080p)
 NBCLX (1080p)
 NCTV79 (1080p)
-NESN (1080p)
 NEW K-POP (1080p)
 NEW K.MOVIES (1080p)
 News of the World USA (1080p)
@@ -809,6 +815,7 @@ PHXTV (720p)
 Pickleball TV (1080p) [Geo-blocked]
 PixL TV (720p)
 Placid (1080p) [Not 24/7]
+Pleasant Programming (1080p)
 Pluto TV Action
 Pluto TV Adventure
 Pluto TV Anime
@@ -919,7 +926,6 @@ Schwab Network (1080p)
 Scientology Network (1080p)
 Scientology Network KSCN-TV (1080p)
 Scientology Network WFTT-TV (1080p)
-Scottsdale Channel 11
 Screen Dreams (720p)
 Scripps News (1080p)
 SEC Network (1080p)
@@ -952,7 +958,6 @@ SPEEDVISION (1080p)
 Spike Outdoors
 Spike Pluto TV
 Spirit TV (720p) [Not 24/7]
-Sports First TV (1080p)
 SportsGrid (1080p)
 SPTV (360p)
 Stadium (1080p)
@@ -1047,6 +1052,7 @@ Tin TV (720p)
 TLC (United States) (1080p)
 TLN KQSL (720p)
 TMZ (1080p) [Geo-blocked]
+TNT (United States) (720p) [Geo-blocked]
 TNT (United States) West (720p) [Geo-blocked]
 Tom And Jerry (720p) [Not 24/7]
 Toonami Aftermath (480p)
@@ -1124,6 +1130,7 @@ Vevo Pop (1080p)
 Vevo R&B (1080p)
 Vevo Retro Rock (1080p)
 Vevo True School Hip-Hop
+VH010 Robot Music Television (1080p)
 VH1 (1080p)
 VH1 Queens of Reality
 VICE TV (1080p)
