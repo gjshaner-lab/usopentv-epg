@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1184 channels currently shown in the app
-(excluded: 61 non-English, 72 manually, 232 not responding)
+1185 channels currently shown in the app
+(excluded: 61 non-English, 72 manually, 231 not responding)
 ============================================================
 
 00s Replay
@@ -475,7 +475,6 @@ Freeform (480p)
 FrightFlix (720p)
 FTF Sports (720p)
 Fubo Sports Network (1080p)
-Fubo Sports Network HD (1080p)
 Fun Roads (720p)
 Funny AF
 Fuse (1080p)
@@ -998,6 +997,8 @@ TED (1080p)
 Teen Mom
 Tempe 11
 Tennis Channel (1080p)
+Tennis Channel +2 (720p)
+Tennis Channel 2 (1080p)
 Teve Vida Network (480p) [Not 24/7]
 TG Junior (720p)
 The Addams Family
