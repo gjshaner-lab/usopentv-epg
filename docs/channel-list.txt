@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1234 channels currently shown in the app
-(excluded: 62 non-English, 72 manually, 194 not responding)
+1177 channels currently shown in the app
+(excluded: 62 non-English, 72 manually, 250 not responding)
 ============================================================
 
 00s Replay
@@ -74,11 +74,8 @@ Absolute Reality by WE TV (1080p)
 Acapulco Shore US
 ACC Digital Network (1080p)
 ACC Network (1080p)
-Access 19 (1080p)
-Access 4 PAC (480p)
 Access Humboldt (1080p)
 Access Nashua (720p)
-Access Tuolumne (720p)
 AccessVision Channel 16 (720p)
 AccessVision Channel 17 (720p)
 AccuWeather NOW (1080p)
@@ -114,6 +111,7 @@ AKC TV (1080p)
 AKC TV Meet the Breeds (1080p)
 AKC TV Puppies (1080p)
 Al-Fady TV (1080p) [Not 24/7]
+Al-Mahdi TV (1080p)
 Aliento Vision (720p) [Not 24/7]
 Alkalema TV (1080p)
 Alkarma TV Family (1080p) [Not 24/7]
@@ -137,6 +135,7 @@ America's Voice News (720p)
 American Heroes Channel (1080p)
 American Horrors (480p)
 Ameritrade (1080p) [Not 24/7]
+AMGA TV (720p) [Not 24/7]
 AMP 1 (720p)
 AMP 2 (720p)
 Amu TV
@@ -157,7 +156,6 @@ Atlas (480p)
 ATXN1 (1080p)
 ATXN2 (1080p)
 ATXN3 (1080p)
-AuroraTV (720p)
 AVI (1080p)
 AVI Rewind (1080p)
 AWE (720p)
@@ -199,8 +197,6 @@ Beyond the Gates
 BHTV10 (720p)
 BHTV35 (720p)
 Big Brother
-BIG Civic Channel (1080p)
-BIG Community Channel (1080p)
 Big Ten Network (1080p)
 Billiard TV (1080p) [Geo-blocked]
 Binge (720p)
@@ -223,19 +219,13 @@ Botflix Radioo (1080p)
 Botflix TV (1080p)
 Bounce (720p)
 Bounce XL (1080p)
-BPTV (360p)
 BPX TV Radio (720p)
 Brat TV (1080p)
-Bravo (1080p)
+Bravo (United States) (720p)
 BritBox Mysteries (1080p)
 Business Rockstars (720p)
 BUTV10 (1080p) [Not 24/7]
 Buzzr (1080p)
-BX Arts (720p)
-BX Culture (720p)
-BX Inform (1080p)
-BX Inspire (720p)
-BX Omni (720p)
 BYU TV (1080p)
 California Music Channel (1080p)
 Camera Smile TV (480p)
@@ -246,10 +236,10 @@ CAN TV27 (1080p)
 CAN TV36 (1080p)
 Canal de la Fe (720p)
 Canela TV (1080p)
-Capital City Connection Montgomery (1080p) [Not 24/7]
 Car Chase (720p)
 Cars.TV (720p)
 Cartoon Network (United States) (1080p)
+Cartoon Network (United States) West (1080p) [Geo-blocked]
 Catholic Faith Network (720p)
 Catholic TV (1080p)
 CBN Family (1080p)
@@ -290,14 +280,10 @@ CBS WTKR (1080p)
 CBS WTVR-TV (1080p)
 CBS WVLT-TV (1080p) [Geo-blocked]
 CC-TV (720p)
-CCX1 (1080p)
 Celebrity Name Game (1080p) [Geo-blocked]
 Celebrity Scene TV (720p)
-Cerritos TV3 (360p)
 CFM TV Channel 98 (360p)
-CGTV (720p)
 Channel 10 (United States) (720p)
-Channel 18 GAC (480p)
 Channel One (United States)
 Charge! (1080p)
 Cheddar News (1080p)
@@ -313,17 +299,13 @@ CinePride (720p)
 Cinevault 80s (540p) [Geo-blocked]
 Cinevault Westerns (540p) [Geo-blocked]
 Circle (1080p)
-City of Fairfield Channel 26 (720p) [Geo-blocked]
 City of Fort Pierce (720p)
-City of Loveland TV (1080p)
-City of Monroe Government Channel (1280p)
 City of Pompano Beach (720p)
 City TV Carlsbad (720p)
 City TV Channel 3/41 (360p)
 CityTV 20 Santa Monica (360p) [Not 24/7]
 CityTV Lakewood (720p)
 CityTV San Diego (360p)
-CityTV Whittier (720p)
 Clarity 4K (2160p) [Geo-blocked]
 Classic Cinema (240p) [Not 24/7]
 Classic Movie Westerns
@@ -333,9 +315,6 @@ Classic TV Crime Drama
 Classic TV Drama
 Classic TV: Families
 Classica (720p)
-CMAC 1 (720p)
-CMAC 2 (720p)
-CMAC 3 (720p)
 CMAP Channel 17 (720p)
 CMAP Channel 18 (720p)
 CMAP Channel 19 (720p)
@@ -344,6 +323,7 @@ CMC-USA Country Music Channel (720p)
 CMT (1080p)
 CMT Equal Play (720p)
 CMTV (720p)
+CNN HD (720p) [Geo-blocked]
 CNN Headlines (1080p) [Geo-blocked]
 CNN Originals (1080p)
 Cold Case Files (1080p) [Geo-blocked]
@@ -352,22 +332,14 @@ Comedy Central Pluto TV
 Comedy Dynamics (1080p)
 Comedy.TV (720p)
 Comet (1080p)
-CommunityTV Channel 189 (360p) [Geo-blocked]
 Concert Channel (720p)
-Concord TV (720p)
-Contra Costa TV [Geo-blocked]
 Cooking Channel (720p)
 Cooking Panda (576p)
 Cops
 Cornerstone TV (720p)
-COStv (1080p)
 Court TV (1080p)
 Create (1080p)
 Create WMPT (720p)
-CreaTV Channel 15 (720p)
-CreaTV Channel 27 (720p)
-CreaTV Channel 28 (720p)
-CreaTV Channel 30 (720p)
 Crime + Investigation (United States) (720p)
 Crimenes Imperfectos
 Crunchyroll (720p)
@@ -394,8 +366,6 @@ Dating Disasters
 Daystar TV (1080p)
 Daystar TV Espanol (720p)
 Daystar TV WSLF-LD (720p)
-DC Council Hearing Room 120 (1080p)
-DCC (1080p)
 DCC: Making the Team
 Deal or No Deal (1080p)
 Degrassi
@@ -404,18 +374,12 @@ DerryTV 17 (720p)
 DerryTV 23 (720p)
 Designated Survivor (1080p) [Geo-blocked]
 Destination America (720p)
-Detroit Channel 10 (720p)
-Detroit Channel 21 (720p)
-Detroit Channel 22 (720p)
-Detroit Channel 68 (720p)
 Discovery Science (United States) (1080p)
 Discovery Turbo (United States) (720p)
 Disney Channel (United States) (720p)
 Disney Junior (United States) (720p)
 Disney XD (United States) (720p)
-District of Columbia Network (1080p)
 Diya TV (1080p)
-DKN (1080p)
 Doctor Who Classic (1080p)
 Dog the Bounty Hunter (720p)
 Dove Channel (1080p)
@@ -435,6 +399,7 @@ EntrepreneurTV (720p)
 ES.TV (720p)
 ESPN (United States) HD (720p)
 ESPN 2 HD (720p)
+ESPN Deportes (1080p)
 ESPNU (720p)
 ESPNU HD (720p)
 EWTN (United States) (720p) [Geo-blocked]
@@ -448,8 +413,6 @@ FanDuel TV (720p)
 Farscape
 Fashion Finds (720p)
 Fast TV (720p)
-FC Public Media (1080p)
-FCTV (1080p)
 Fear Factor (1080p)
 Feel Good Drama
 Fernandina Beach Channel (720p) [Not 24/7]
@@ -464,42 +427,42 @@ FNX KVCR-DT [Geo-blocked]
 Food Network (United States) (720p)
 Forensic Files
 Forever Kids
-Fox KBSI (720p) [Not 24/7]
-Fox KCPQ (1080p)
-Fox KDFW (1080p)
-Fox KMSP-TV (1080p) [Geo-blocked]
-Fox KRIV (1080p)
-Fox KSAZ-TV (1080p)
-Fox KSTU (1080p)
-Fox KTBC (1080p)
-Fox KTTV (1080p)
-Fox KVVU-TV (1080p) [Geo-blocked]
+Fox (United States) KBSI (720p) [Not 24/7]
+Fox (United States) KCPQ (1080p)
+Fox (United States) KDFW (1080p)
+Fox (United States) KMSP-TV (1080p) [Geo-blocked]
+Fox (United States) KRIV (1080p)
+Fox (United States) KSAZ-TV (1080p)
+Fox (United States) KSTU (1080p)
+Fox (United States) KTBC (1080p)
+Fox (United States) KTTV (1080p)
+Fox (United States) KVVU-TV (1080p) [Geo-blocked]
+Fox (United States) WAGA-TV (1080p)
+Fox (United States) WALA-TV (1080p) [Geo-blocked]
+Fox (United States) WBRC (1080p) [Geo-blocked]
+Fox (United States) WDRB (1080p)
+Fox (United States) WFTX-TV (720p)
+Fox (United States) WFXT (1080p) [Geo-blocked]
+Fox (United States) WHBQ-TV (1080p)
+Fox (United States) WHNS (1080p) [Geo-blocked]
+Fox (United States) WITI (1080p)
+Fox (United States) WJBK (1080p)
+Fox (United States) WNYW (1080p)
+Fox (United States) WTTG (1080p)
+Fox (United States) WTVT (1080p)
+Fox (United States) WTXF-TV (1080p)
+Fox (United States) WVUE-DT (1080p) [Geo-blocked]
+Fox (United States) WXIX-TV (1080p) [Geo-blocked]
+Fox (United States) WXMI (1080p)
+Fox (United States) WXXV-TV (720p)
 Fox News International (1080p)
 Fox News Radio (720p)
 Fox Soul (1080p)
 Fox Sports 1 (720p)
-Fox WAGA-TV (1080p)
-Fox WALA-TV (1080p) [Geo-blocked]
-Fox WBRC (1080p) [Geo-blocked]
-Fox WDRB (1080p)
 Fox Weather (1080p)
 Fox Weather KTVU (1080p)
 Fox Weather WFLD (1080p) [Geo-blocked]
 Fox Weather WOFL (1080p)
-Fox WFTX-TV (720p)
-Fox WFXT (1080p) [Geo-blocked]
-Fox WHBQ-TV (1080p)
-Fox WHNS (1080p) [Geo-blocked]
-Fox WITI (1080p)
-Fox WJBK (1080p)
-Fox WNYW (1080p)
-Fox WTTG (1080p)
-Fox WTVT (1080p)
-Fox WTXF-TV (1080p)
-Fox WVUE-DT (1080p) [Geo-blocked]
-Fox WXIX-TV (1080p) [Geo-blocked]
-Fox WXMI (1080p)
-Fox WXXV-TV (720p)
 Free Speech TV (720p)
 Freeform West (480p)
 FrightFlix (720p)
@@ -509,7 +472,6 @@ Fubo Sports Network HD (1080p)
 Fun Roads (720p)
 Funny AF
 Fuse (1080p)
-G10TV (1080p)
 Galxy TV (720p)
 Game Show Network (1080p)
 Garfield and Friends
@@ -519,7 +481,6 @@ Gem Shopping Network (720p)
 Genesis Science Network (720p)
 Girlfriends Films
 Glendale 11 AZ (360p)
-Glendale TV (720p) [Geo-blocked]
 Global Fashion Channel (1080p)
 GOD TV USA (720p)
 God's Learning Channel KPCB-DT (480p)
@@ -546,18 +507,15 @@ Hasbro Legends (1080p) [Geo-blocked]
 HauntTV (1080p)
 HBCU-GO Sports (720p)
 HBO Comedy (1080p)
-HBTV (720p)
-HCTV Educational Access Channel
-HCTV Government Channel
-HCTV Public Access Channel
 Heartland (720p)
 Heartland Web
 HerSphere (1080p) [Geo-blocked]
 Hi-YAH! (1080p)
+High Vision TV (1080p) [Not 24/7]
 Hillsborough TV (360p)
 His Glory TV (1080p)
+History (United States) (720p)
 History Hit (1080p)
-HKTV (1080p) [Geo-blocked]
 HLN (1080p)
 HMI PROMZ NEWS (720p)
 Hmong Star TV (720p) [Not 24/7]
@@ -565,6 +523,10 @@ Hmong TV Network (720p)
 Hogan's Heroes
 HollyWire (720p)
 Homeful US (1080p)
+Hope Channel Inter-America (1080p)
+Hope Channel Inter-America English (1080p)
+Hope Channel International (1080p)
+Hope Channel North America (1080p)
 Horizons Wild (1080p)
 Hot Bench (720p)
 HSN (1080p)
@@ -585,6 +547,7 @@ INSP (720p)
 Instant Saga
 InTouch+ (1080p) [Geo-blocked]
 Investiga US
+Investigation Discovery (United States) (1080p) [Geo-blocked]
 INWILD (1080p)
 ION Plus (1080p)
 ION TV (1080p)
@@ -607,17 +570,15 @@ Justice Central.TV (720p)
 K-Content by CJ ENM (1080p)
 Kajou TV (720p) [Not 24/7]
 Kartoon Channel! (1080p)
-KBRI-8 (720p)
 KBSV 23.1 (720p) [Not 24/7]
-KCAT (1080p)
 Kentucky Educational Television WKMJ-TV (480p)
 Kentucky Educational Television WKPC-TV (480p)
 Kern County TV (720p)
 Kevin Hart's LOL! Network (1080p) [Geo-blocked]
-KFON TV (720p) [Geo-blocked]
 Kids Movie Club
 KidsFlix (1080p) [Not 24/7]
 KIIO-LD 10.1
+KIIO-LD 10.4 (480p)
 KMCT-TV 39.1
 KNOV-CD 41.1 (720p)
 KNXV-TV 61.1 (1080p)
@@ -626,8 +587,6 @@ KRGV-TV 5.2 (720p) [Geo-blocked]
 KSCE 38.1 (360p)
 KSCE 38.3 (360p)
 KVTN-DT 25.1 (720p)
-La Voz de Jesus HD (720p) [Not 24/7]
-LA36 (1080p)
 Lacrosse TV (720p)
 Laff (576p)
 Laff More (1080p) [Geo-blocked]
@@ -671,11 +630,6 @@ Martin County TV (720p)
 Mas adrenalina
 Matlock
 Maverick Black Cinema (1080p)
-Maxcine (720p)
-Maxcine 2 (720p)
-Maxcine Comedy (720p)
-Maxcine Family (720p)
-Maxcine Kids (720p)
 MBC 1 USA (1080p) [Geo-blocked]
 MBC 3 USA (1080p) [Geo-blocked]
 MBC America (1080p)
@@ -705,10 +659,7 @@ MNT KPTV (1080p) [Geo-blocked]
 MNT WFLD (1080p)
 MNT WOIO (720p)
 Mohabat TV (United States) (540p)
-Monroe Community Media Education Channel (1080p)
-Monroe Community Media Public Access Channel (1080p)
 Monroe County TV (1080p)
-Montgomery Channel (1080p)
 More True Crime
 More TV Drama
 More TV Sitcoms
@@ -733,6 +684,10 @@ Naruto (1080p)
 Nash Bridges (720p)
 Nashua ETV (720p)
 NAT TV (1080p)
+Natick Education Channel (720p)
+Natick Government Channel (720p)
+Natick Public Access Channel (720p)
+National Geographic (United States) (720p)
 National Geographic Wild (United States) (1080p)
 NBA TV (720p)
 NBC Comedy Vault (1080p)
@@ -848,7 +803,6 @@ PHXTV (720p)
 Pickleball TV (1080p) [Geo-blocked]
 PixL TV (720p)
 Placid (1080p) [Not 24/7]
-Pleasant Programming (1080p)
 Pluto TV Action
 Pluto TV Adventure
 Pluto TV Anime
@@ -962,10 +916,7 @@ Scientology Network WFTT-TV (1080p)
 Scottsdale Channel 11
 Screen Dreams (720p)
 Scripps News (1080p)
-SCVTV (1080p)
 SEC Network (1080p)
-SF Commons 29 (480p)
-SF Commons 76 (480p)
 SFGovTV (720p)
 SFGovTV2 (720p)
 SGTN-49 (720p)
@@ -997,7 +948,6 @@ Spike Pluto TV
 Spirit TV (720p) [Not 24/7]
 SportsGrid (1080p)
 SPTV (360p)
-St Lucie Public Schools
 Stadium (1080p)
 Star Action (720p)
 Star Channel International (720p)
@@ -1027,7 +977,6 @@ TAP TV Channel 24 (720p)
 TAP TV Channel 25 (720p)
 Tastemade (1080p)
 Tastemade Travel (1080p)
-TBCN (480p)
 TBN Armenia (1080p)
 TBN Pacific
 TBN Ukraine (720p)
@@ -1037,7 +986,6 @@ TCM (United States) (720p)
 TCM (United States) West (720p) [Geo-blocked]
 TED (1080p)
 Teen Mom
-Temecula TV (1080p)
 Tempe 11
 Tennis Channel (1080p)
 Tennis Channel +2 (720p)
@@ -1085,15 +1033,14 @@ theDove TV (720p)
 TheGrio TV (720p)
 TheGrio TV FAST (1080p)
 This Old House (1080p)
-Thornton 8 (1080p)
 Three's Company
 Timeless TV
 Tin TV (720p)
 TLC (United States) (1080p)
 TLN KQSL (720p)
 TMZ (1080p) [Geo-blocked]
+TNT (United States) (720p) [Geo-blocked]
 TNT (United States) West (720p) [Geo-blocked]
-Tom And Jerry (720p) [Not 24/7]
 Toonami Aftermath (480p)
 Toonami Aftermath West (480p)
 ToonGoggles (720p)
@@ -1109,7 +1056,6 @@ True History (720p)
 truTV (1080p)
 truTV West (720p) [Geo-blocked]
 TSTV (720p)
-Turismo HD (720p) [Not 24/7]
 TUTV (1080p)
 TV Hispanic [Not 24/7]
 TV Land Drama
@@ -1142,7 +1088,6 @@ TVS Sports Bureau (720p)
 TVS Talk Network (360p)
 TVS Tally Ho (360p)
 TVS Tavern (480p)
-TVS Television Network (480p)
 TVS Travel Network (720p) [Not 24/7]
 TVS Turbo (360p)
 TVS Vintage Network (360p)
@@ -1177,7 +1122,6 @@ VH1 Queens of Reality
 VICE TV (1080p)
 Video Mix TV (1080p)
 VoA TV (1080p)
-VSCTV (1080p)
 VSiN (720p)
 W14DK-D 14.1 (720p)
 W14DK-D 14.2 (720p)
@@ -1205,7 +1149,6 @@ Whiplash II (480p)
 White Plains Community Media (360p)
 WHOH-TV (360p)
 Wild 'N Out
-Willamette Falls Media Center (1080p)
 Willow Sports (1080p)
 Window TV (720p)
 Wine Watches & Whiskey (1080p)
