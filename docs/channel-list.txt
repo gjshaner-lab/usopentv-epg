@@ -368,6 +368,8 @@ Dating Disasters
 Daystar TV (1080p)
 Daystar TV Espanol (720p)
 Daystar TV WSLF-LD (720p)
+DC Council Hearing Room 120 (1080p)
+DCC (1080p)
 DCC: Making the Team
 Deal or No Deal (1080p)
 Degrassi
@@ -382,7 +384,9 @@ Discovery Turbo (United States) (720p)
 Disney Channel (United States) (720p)
 Disney Junior (United States) (720p)
 Disney XD (United States) (720p)
+District of Columbia Network (1080p)
 Diya TV (1080p)
+DKN (1080p)
 Doctor Who Classic (1080p)
 Dog the Bounty Hunter (720p)
 Dove Channel (1080p)
@@ -481,7 +485,6 @@ Funny AF
 Fuse (1080p)
 FX (United States) (720p)
 FXX (720p)
-FYI (1080p)
 Galxy TV (720p)
 Game Show Network (1080p)
 Garfield and Friends
@@ -646,7 +649,6 @@ Maverick Black Cinema (1080p)
 Maxcine (720p)
 Maxcine 2 (720p)
 Maxcine Comedy (720p)
-Maxcine Family (720p)
 Maxcine Kids (720p)
 MBC 1 USA (1080p) [Geo-blocked]
 MBC 3 USA (1080p) [Geo-blocked]
@@ -812,7 +814,6 @@ PCT Channel 26 (720p)
 PCT Channel 27 (720p)
 PCTV 26 (480p)
 PCTV 28 (480p)
-People Are Awesome (1080p)
 Peppa Pig
 Perry Mason
 Pets.TV (720p)
@@ -998,7 +999,6 @@ TAP TV Channel 24 (720p)
 TAP TV Channel 25 (720p)
 Tastemade (1080p)
 Tastemade Travel (1080p)
-TBN Armenia (1080p)
 TBN Pacific
 TBN Ukraine (720p)
 TBS (720p) [Geo-blocked]
