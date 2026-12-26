@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1201 channels currently shown in the app
-(excluded: 62 non-English, 72 manually, 226 not responding)
+1204 channels currently shown in the app
+(excluded: 62 non-English, 72 manually, 224 not responding)
 ============================================================
 
 00s Replay
@@ -649,6 +649,7 @@ Maverick Black Cinema (1080p)
 Maxcine (720p)
 Maxcine 2 (720p)
 Maxcine Comedy (720p)
+Maxcine Family (720p)
 Maxcine Kids (720p)
 MBC 1 USA (1080p) [Geo-blocked]
 MBC 3 USA (1080p) [Geo-blocked]
@@ -814,6 +815,7 @@ PCT Channel 26 (720p)
 PCT Channel 27 (720p)
 PCTV 26 (480p)
 PCTV 28 (480p)
+People Are Awesome (1080p)
 Peppa Pig
 Perry Mason
 Pets.TV (720p)
@@ -824,6 +826,7 @@ PHXTV (720p)
 Pickleball TV (1080p) [Geo-blocked]
 PixL TV (720p)
 Placid (1080p) [Not 24/7]
+Pleasant Programming – The Robot Meditation Channel (1080p)
 Pluto TV Action
 Pluto TV Adventure
 Pluto TV Anime
@@ -966,7 +969,6 @@ Spark TV Light & Love (1080p)
 SPEEDVISION (1080p)
 Spike Outdoors
 Spike Pluto TV
-Spirit TV (720p) [Not 24/7]
 SportsGrid (1080p)
 SPTV (360p)
 Stadium (1080p)
@@ -1047,6 +1049,7 @@ The Price Is Right: The Barker Era (720p)
 The Rifleman
 The Walk TV
 The Walking Dead Universe (1080p)
+The Weather Channel (1080p)
 The Wild Wild West
 The Word Network (1080p)
 The Young Turks (720p)
