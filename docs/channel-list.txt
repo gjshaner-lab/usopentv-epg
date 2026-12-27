@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1194 channels currently shown in the app
-(excluded: 62 non-English, 72 manually, 234 not responding)
+1202 channels currently shown in the app
+(excluded: 63 non-English, 72 manually, 225 not responding)
 ============================================================
 
 00s Replay
@@ -135,7 +135,6 @@ America's Voice News (720p)
 American Heroes Channel (1080p)
 American Horrors (480p)
 Ameritrade (1080p) [Not 24/7]
-AMGA TV (720p) [Not 24/7]
 AMP 1 (720p)
 AMP 2 (720p)
 Amu TV
@@ -306,6 +305,7 @@ City TV Carlsbad (720p)
 City TV Channel 3/41 (360p)
 CityTV 20 Santa Monica (360p) [Not 24/7]
 CityTV Lakewood (720p)
+CityTV San Diego (360p)
 Clarity 4K (2160p) [Geo-blocked]
 Classic Cinema (240p) [Not 24/7]
 Classic Movie Westerns
@@ -484,6 +484,7 @@ Funny AF
 Fuse (1080p)
 FX (United States) (720p)
 FXX (720p)
+FYI (1080p)
 Galxy TV (720p)
 Game Show Network (1080p)
 Garfield and Friends
@@ -662,6 +663,11 @@ Merit Street (1080p)
 MeTV
 MeTV Toons
 Midnight Pulp (1080p)
+Midpen Media Center Channel 26 (720p)
+Midpen Media Center Channel 28 (720p)
+Midpen Media Center Channel 29 (720p)
+Midpen Media Center Channel 30 (720p)
+Midpen Media Center Channel 75 (720p)
 Midsomer Murders (1080p)
 Mission Impossible
 Mission TV (1080p) [Not 24/7]
@@ -1054,11 +1060,14 @@ This Old House (1080p)
 Three's Company
 Timeless TV
 Tin TV (720p)
+TLC (United States) (1080p)
 TLN KQSL (720p)
 TMZ (1080p) [Geo-blocked]
 TNT (United States) (720p) [Geo-blocked]
 TNT (United States) West (720p) [Geo-blocked]
 Tom And Jerry (720p) [Not 24/7]
+Toonami Aftermath (480p)
+Toonami Aftermath West (480p)
 ToonGoggles (720p)
 Top Stories by Newsy (720p)
 Tosh.0
@@ -1105,7 +1114,6 @@ TVS Sports Bureau (720p)
 TVS Talk Network (360p)
 TVS Tally Ho (360p)
 TVS Tavern (480p)
-TVS Television Network (480p)
 TVS Travel Network (720p) [Not 24/7]
 TVS Turbo (360p)
 TVS Vintage Network (360p)
