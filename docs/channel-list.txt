@@ -1,5 +1,5 @@
 US Open TV -- Channel List
-1173 channels currently shown in the app
+1174 channels currently shown in the app
 (excluded: 63 non-English, 71 manually, 227 not responding)
 ============================================================
 
@@ -111,6 +111,7 @@ AKC TV Meet the Breeds (1080p)
 AKC TV Puppies (1080p)
 Al-Fady TV (1080p) [Not 24/7]
 Al-Mahdi TV (1080p)
+Aliento Vision (720p) [Not 24/7]
 Alkalema TV (1080p)
 Alkarma TV Family (1080p) [Not 24/7]
 Alkarma TV Middle East (1080p) [Not 24/7]
@@ -130,6 +131,7 @@ America's Next Top Model
 America's Test Kitchen (720p)
 American Heroes Channel (720p)
 Ameritrade (1080p) [Not 24/7]
+AMGA TV (720p) [Not 24/7]
 AMP 1 (720p)
 AMP 2 (720p)
 Amu TV
@@ -539,6 +541,7 @@ I Love Lucy
 iCarly SD
 IFC (1080p)
 iHolyfield TV WHPS-CD (614p)
+Imam Hussein TV3 English (1080p)
 Impact Network (720p)
 Impossible Quiz Show (1080p)
 In the Kitchen (720p)
@@ -578,7 +581,6 @@ Kevin Hart's LOL! Network (1080p) [Geo-blocked]
 Kids Movie Club
 KidsFlix (1080p) [Not 24/7]
 KIIO-LD 10.1
-KIIO-LD 10.4 (480p)
 KMCT-TV 39.1
 KNOV-CD 41.1 (720p)
 KNXV-TV 61.1 (1080p)
@@ -691,7 +693,7 @@ NAT TV (1080p)
 Natick Education Channel (720p)
 Natick Government Channel (720p)
 Natick Public Access Channel (720p)
-National Geographic (United States) (720p)
+National Geographic (United States) (1080p)
 National Geographic Wild (United States) (1080p)
 NBA TV (720p)
 NBC Comedy Vault (1080p)
@@ -713,7 +715,6 @@ NBC WPXI (1080p)
 NBC WSMV-TV (1080p) [Geo-blocked]
 NBC WTMJ-TV (1080p)
 NBC WTVJ (1080p)
-NCTV79 (1080p)
 NEW K-POP (1080p)
 NEW K.MOVIES (1080p)
 News of the World USA (1080p)
