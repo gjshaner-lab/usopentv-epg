@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-998 channels currently shown in the app
-(excluded: 63 non-English, 71 manually, 403 not responding)
+1003 channels currently shown in the app
+(excluded: 63 non-English, 71 manually, 397 not responding)
 ============================================================
 
 00s Replay
@@ -70,6 +70,7 @@ ABC WWSB (1080p) [Geo-blocked]
 ABHP TV (480p)
 ABN Bible Movies Channel (720p)
 Absolute Reality by WE TV (1080p)
+Acapulco Shore US
 ACC Digital Network (1080p)
 ACC Network (1080p)
 Access Humboldt (1080p)
@@ -163,7 +164,6 @@ BATV Government Channel (1080p)
 BATV Public Channel (1080p)
 BBC America (1080p)
 BBC Drama US (1080p)
-BBC Earth US (1080p)
 BBC Food (1080p)
 BBC Home & Garden (1080p)
 Beach TV Florida & Alabama (720p)
@@ -214,7 +214,6 @@ Canal de la Fe (720p)
 Canela TV (1080p)
 Cars.TV (720p)
 Cartoon Network (United States) (720p) [Not 24/7;Geo-blocked]
-Cartoon Network (United States) West (1080p) [Geo-blocked]
 Catholic Faith Network (720p)
 Catholic TV (1080p)
 CBN Family (1080p)
@@ -240,7 +239,6 @@ CBS News Minnesota (720p)
 CBS News New York (720p)
 CBS News Sacramento (720p)
 CBS Sports Golazo Network (720p)
-CBS WANF (1080p) [Geo-blocked]
 CBS WCBI-TV (720p)
 CBS WDBJ (1080p) [Geo-blocked]
 CBS WDEF-TV (720p)
@@ -287,7 +285,6 @@ CMAP Channel 20 (720p)
 CMC-USA Country Music Channel (720p)
 CMT (720p)
 CMTV (720p)
-CNN HD (720p) [Geo-blocked]
 CNN Headlines (1080p) [Geo-blocked]
 CNN Originals (1080p)
 Cold Case Files (1080p) [Geo-blocked]
@@ -333,7 +330,6 @@ Destination America (720p)
 Discovery Channel (United States) (1080p)
 Discovery Science (United States) (1080p)
 Discovery Turbo (United States) (720p)
-Disney Channel (United States) (720p) [Geo-blocked]
 Disney Junior (United States) (720p)
 Disney XD (United States) (720p)
 District of Columbia Network (1080p)
@@ -459,7 +455,6 @@ Hi-YAH! (1080p)
 High Vision TV (1080p) [Not 24/7]
 Hillsborough TV (360p)
 His Glory TV (1080p)
-History (United States) (720p)
 History Hit (1080p)
 HLN (1080p)
 HMI PROMZ NEWS (720p)
@@ -486,7 +481,6 @@ Impossible Quiz Show (1080p)
 In the Kitchen (720p)
 INSP (720p)
 InTouch+ (1080p) [Geo-blocked]
-Investigation Discovery (United States) (1080p) [Geo-blocked]
 INWILD (1080p)
 ION Plus (1080p)
 ION TV (1080p)
@@ -514,6 +508,7 @@ Kern County TV (720p)
 Kevin Hart's LOL! Network (1080p) [Geo-blocked]
 KidsFlix (1080p) [Not 24/7]
 KIIO-LD 10.1
+KIIO-LD 10.4 (480p)
 KMCT-TV 39.1
 KNOV-CD 41.1 (720p)
 KNXV-TV 61.1 (1080p)
@@ -641,7 +636,6 @@ Newsmax TV (720p)
 NFL Network (1080p)
 NHL Network (1080p)
 NHRA TV (1080p)
-Nick Jr. (United States) (720p)
 Nickelodeon (United States) (1080p) [Not 24/7]
 Nicktoons (United States) (720p)
 Ninja Kidz TV (1080p)
@@ -662,6 +656,7 @@ Olelo 55 (720p)
 Omid e Iran TV
 On Patrol: Live (1080p)
 One America News Network (720p)
+One Piece
 Ontario Public Access Channel (360p)
 OnTV4U (1080p)
 Orange Government Access TV (720p)
@@ -674,11 +669,13 @@ OWN (720p)
 Pac-12 Insider (1080p)
 Pacific Island Network (1080p)
 Palm Beaches TV (720p)
+Paramount Movie Channel
 Paramount Network (United States) (1080p)
 Pasco TV (480p)
 Payam Javan TV (720p) [Not 24/7]
 Payam-e-Afghan TV (480p) [Not 24/7]
 Payvand TV (United States) (720p)
+PBR RidePass (720p)
 PBS (1080p) [Geo-blocked]
 PBS Antiques Roadshow (1080p)
 PBS KCET
@@ -714,6 +711,14 @@ Pickleball TV (1080p) [Geo-blocked]
 PixL TV (720p)
 Placid (1080p) [Not 24/7]
 Pleasant Programming – The Robot Meditation Channel (1080p)
+Pluto TV Cars
+Pluto TV Cine Comedia (United States)
+Pluto TV Hometown Drama
+Pluto TV Misterios Medicos
+Pluto TV Reality
+Pluto TV The Twilight Zone
+Pluto TV Trending Now
+Pluto TV Wipeout
 pocket.watch (1080p)
 Pocono Television Network (1080p)
 Popular Science (1080p) [Geo-blocked]
@@ -872,7 +877,6 @@ Timeless TV
 Tin TV (720p)
 TLN KQSL (720p)
 TMZ (1080p) [Geo-blocked]
-TNT (United States) (720p) [Geo-blocked]
 TNT (United States) West (720p) [Geo-blocked]
 Tom And Jerry (720p) [Not 24/7]
 Toonami Aftermath (480p)
@@ -952,6 +956,7 @@ VSiN (720p)
 W14DK-D 14.1 (720p)
 W14DK-D 14.2 (720p)
 WACX 55.1 (720p)
+WANF 46.1 (1080p) [Geo-blocked]
 WATC-DT 57.1 (1080p)
 WATC-DT 57.2 (720p)
 Watch it KID! (720p)
