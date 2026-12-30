@@ -27,7 +27,6 @@ US Open TV -- Channel List
 48 Hours (1080p)
 50 Cent Action (720p)
 60 Days In by A&E (1080p)
-70s Cinema
 80s Rewind
 90's Kids
 90s Kids TV 2
@@ -323,7 +322,6 @@ DCC (1080p)
 Deal or No Deal (1080p)
 Denver 8 TV (720p)
 DerryTV 17 (720p)
-DerryTV 23 (720p)
 Designated Survivor (1080p) [Geo-blocked]
 Destination America (720p)
 Discovery Channel (United States) (1080p)
@@ -368,6 +366,7 @@ Fast TV (720p)
 Fear Factor (1080p)
 Fernandina Beach Channel (720p) [Not 24/7]
 Fierro a Fondo TV (1080p)
+FilmRise Forensic Files (720p) [Geo-blocked]
 FINTECH.TV (1080p)
 Flowers TV USA (396p)
 FMH Movies (1080p)
@@ -421,6 +420,7 @@ Fun Roads (720p)
 Fuse (1080p)
 FX (United States) (720p)
 FXX (720p)
+FYI (1080p)
 Galxy TV (720p)
 Game Show Network (720p) [Not 24/7]
 GCN America (720p)
@@ -476,6 +476,7 @@ HTV 1 Houston Television (720p)
 HTV 2 Houston Television (720p)
 Hungry (720p)
 IFC (1080p)
+iHolyfield TV WHPS-CD (614p)
 Imam Hussein TV3 English (1080p)
 Impact Network (720p)
 Impossible Quiz Show (1080p)
@@ -498,6 +499,7 @@ Johnny Carson TV (720p)
 Journy (720p)
 Judge Faith (1080p) [Geo-blocked]
 Judge Nosey (1080p)
+Just for Laughs Gags (1080p)
 Justice Central.TV (720p)
 K-Content by CJ ENM (1080p)
 Kajou TV (720p) [Not 24/7]
@@ -637,7 +639,9 @@ NFL Network (1080p)
 NHL Network (1080p)
 NHRA TV (1080p)
 Nick Jr. (United States) (720p)
+Nick Jr. Pluto TV (720p)
 Nickelodeon (United States) (1080p) [Not 24/7]
+Nickelodeon Pluto TV (720p)
 Nicktoons (United States) (720p)
 Ninja Kidz TV (1080p)
 NMBTV (720p)
@@ -657,7 +661,6 @@ Olelo 55 (720p)
 Omid e Iran TV
 On Patrol: Live (1080p)
 One America News Network (720p)
-One Piece
 Ontario Public Access Channel (360p)
 OnTV4U (1080p)
 Orange Government Access TV (720p)
@@ -670,14 +673,11 @@ OWN (720p)
 Pac-12 Insider (1080p)
 Pacific Island Network (1080p)
 Palm Beaches TV (720p)
-Paramount Movie Channel
 Paramount Network (United States) (1080p)
-Paramount+ Picks
 Pasco TV (480p)
 Payam Javan TV (720p) [Not 24/7]
 Payam-e-Afghan TV (480p) [Not 24/7]
 Payvand TV (United States) (720p)
-PBR RidePass (720p)
 PBS (1080p) [Geo-blocked]
 PBS Antiques Roadshow (1080p)
 PBS KCET
@@ -704,7 +704,6 @@ PCT Channel 27 (720p)
 PCTV 26 (480p)
 PCTV 28 (480p)
 People Are Awesome (1080p)
-Peppa Pig
 Pets.TV (720p)
 PGA Tour (1080p)
 PhillyCAM (720p)
@@ -967,6 +966,7 @@ We TV (1080p)
 WeatherNation (1080p)
 WeatherSpy (United States) (720p)
 WeHoTV (360p)
+Westerns 4U (1080p)
 WFTS-TV 32.1 (1080p)
 WGGS-TV 16.1
 Whiplash (720p)
