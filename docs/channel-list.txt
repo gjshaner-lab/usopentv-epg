@@ -1,6 +1,6 @@
 US Open TV -- Channel List
-1002 channels currently shown in the app
-(excluded: 63 non-English, 72 manually, 414 not responding)
+1003 channels currently shown in the app
+(excluded: 63 non-English, 72 manually, 411 not responding)
 ============================================================
 
 00s Replay
@@ -29,9 +29,7 @@ US Open TV -- Channel List
 70s Cinema
 80s Rewind
 90's Kids
-90s Kids TV 2
 Aastha International (576p)
-ABC (720p) [Not 24/7]
 ABC KAAL (1080p)
 ABC KATC (1080p)
 ABC KERO-TV (1080p)
@@ -209,6 +207,7 @@ Canela TV (1080p)
 Cars.TV (720p)
 Cartoon Network (United States) (720p) [Not 24/7;Geo-blocked]
 Cartoon Network (United States) West (1080p) [Geo-blocked]
+Catholic Faith Network (720p)
 Catholic TV (1080p)
 CBN Family (1080p)
 CBN News (1080p)
@@ -360,7 +359,6 @@ ESPN 2 HD (720p)
 ESPN Deportes (1080p)
 ESPNU HD (720p)
 EWTN (United States) (720p) [Geo-blocked]
-Extrema TV (United States) (720p)
 F1 Channel (1080p) [Geo-blocked]
 FailArmy (720p)
 Faith TV (1080p)
@@ -515,7 +513,6 @@ Kern County TV (720p)
 Kevin Hart's LOL! Network (1080p) [Geo-blocked]
 KidsFlix (1080p) [Not 24/7]
 KIIO-LD 10.1
-KIIO-LD 10.4 (480p)
 KMCT-TV 39.1
 KNOV-CD 41.1 (720p)
 KPVM-LD 25.1 (720p)
@@ -662,7 +659,6 @@ Olelo 55 (720p)
 Omid e Iran TV
 On Patrol: Live (1080p)
 One America News Network (720p)
-One Piece
 Ontario Public Access Channel (360p)
 OnTV4U (1080p)
 Orange Government Access TV (720p)
@@ -675,12 +671,10 @@ OWN (720p)
 Pac-12 Insider (1080p)
 Pacific Island Network (1080p)
 Palm Beaches TV (720p)
-Paramount Movie Channel
 Paramount Network (United States) (1080p)
-Paramount+ Picks
 Paramount+ with Showtime (720p)
 Pasco TV (480p)
-Payam-e-Afghan TV (480p) [Not 24/7]
+Payam Javan TV (720p) [Not 24/7]
 Payvand TV (United States) (720p)
 PBR RidePass (720p)
 PBS (1080p) [Geo-blocked]
@@ -710,6 +704,7 @@ PCTV 26 (480p)
 PCTV 28 (480p)
 People Are Awesome (1080p)
 Peppa Pig
+Perry Mason
 Pets.TV (720p)
 PGA Tour (1080p)
 PhillyCAM (720p)
@@ -719,6 +714,12 @@ Pickleball TV (1080p) [Geo-blocked]
 PixL TV (720p)
 Placid (1080p) [Not 24/7]
 Pleasant Programming – The Robot Meditation Channel (1080p)
+Pluto TV Action
+Pluto TV Adventure
+Pluto TV Anime
+Pluto TV Anime Movies
+Pluto TV Cars
+Pluto TV Cine Comedia (United States)
 pocket.watch (1080p)
 Pocono Television Network (1080p)
 Popular Science (1080p) [Geo-blocked]
@@ -763,7 +764,6 @@ Roar (1080p)
 Roar KCWX (720p) [Not 24/7]
 Roar KOKI-TV (1080p)
 RTH-TV1 (1080p)
-RTN Chicago (480p)
 RTR-Planeta US (720p) [Geo-blocked]
 RVTV (1080p)
 RVTV Civic (720p)
@@ -780,6 +780,7 @@ Schwab Network (1080p)
 Scientology Network (1080p)
 Scientology Network KSCN-TV (1080p)
 Scientology Network WFTT-TV (1080p)
+Scottsdale Channel 11
 Screambox TV (1080p)
 Screen Dreams (720p)
 Scripps News (1080p)
@@ -877,7 +878,7 @@ Timeless TV
 Tin TV (720p)
 TLN KQSL (720p)
 TMZ (1080p) [Geo-blocked]
-TNT (United States) (720p) [Geo-blocked]
+TNT (United States) (480i)
 TNT (United States) West (720p) [Geo-blocked]
 Tom And Jerry (720p) [Not 24/7]
 Toonami Aftermath (480p)
@@ -894,7 +895,6 @@ TSTV (720p)
 Turismo HD (720p) [Not 24/7]
 TUTV (1080p)
 TV Hispanic [Not 24/7]
-TV Panou (720p) [Not 24/7]
 TV4 (United States) (360p)
 TVE Internacional America HD (1080p) [Geo-blocked]
 TVS Bowling Network (720p)
@@ -959,6 +959,7 @@ W14DK-D 14.1 (720p)
 W14DK-D 14.2 (720p)
 WANF 46.1 (1080p) [Geo-blocked]
 WATC-DT 57.1 (1080p)
+WATC-DT 57.2 (720p)
 Watch it KID! (720p)
 Watch it Scream! (720p)
 Waypoint TV (1080p)
